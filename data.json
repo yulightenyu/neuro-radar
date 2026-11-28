@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T06:11:19.376095Z",
+  "updated": "2026-11-28T19:31:14.246802Z",
   "feeds": [
     {
       "id": "drug",
@@ -35,6 +35,16 @@
   ],
   "items": {
     "drug": [
+      {
+        "pmid": "43105079",
+        "title": "Bayesian reappraisal of favorable anti-amyloid trials in Alzheimer's disease: updating the cumulative evidence.",
+        "journal": "Alzheimer's &amp; dementia (New York, N.",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43105079/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43088962",
         "title": "Molecular Nuclear Imaging in Neurodegenerative Disorders: Advances in Amyloid and Tau PET, Dopaminergic Imaging, and Emerging Protein-Specific Tracers, 1992-2025.",
@@ -104,19 +114,39 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/42995156/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "42994417",
-        "title": "[Donanemab in Early Symptomatic Alzheimer's Disease: Navigating Divergent Evidence Standards Between Regulatory Approval and Added-Benefit Assessment (AMNOG)].",
-        "journal": "Fortschritte der Neurologie-Psychiatrie",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/42994417/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "mech": [
+      {
+        "pmid": "43106157",
+        "title": "A precision acetate-producing probiotic alters brain metabolism, reduces neuroinflammation, and modifies brain gene expression in pre-symptomatic APOE4 mice.",
+        "journal": "Gut microbes",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43106157/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43104980",
+        "title": "Peripheral T- and B-cell immune signatures in early Alzheimer's disease.",
+        "journal": "Frontiers in immunology",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43104980/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43104223",
+        "title": "In Vitro and In Vivo Evaluation of the Neuroprotective Effects of Methanolic Bark Extract of Aporosa cardiosperma in Experimental Models Relevant to Alzheimer's Disease.",
+        "journal": "Molecular neurobiology",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43104223/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43102606",
         "title": "Relative tracer delivery from [18F]MK6240 PET imaging as a perfusion-sensitive biomarker across aging and clinically defined cognitive impairment.",
@@ -166,39 +196,19 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43099878/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43099643",
-        "title": "Amygdala shows heterogeneous atrophy and tauopathy patterns across the AD continuum.",
-        "journal": "Alzheimer's research &amp; therapy",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43099643/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43099619",
-        "title": "Inflammasomes: central mediators of neuroinflammatory neurodegeneration in Alzheimer's and Parkinson's disease.",
-        "journal": "Molecular neurodegeneration",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43099619/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43099235",
-        "title": "The ACOD1-itaconate axis in alzheimer's disease: immunometabolic mechanisms and therapeutic opportunities.",
-        "journal": "Metabolic brain disease",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43099235/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "dx": [
+      {
+        "pmid": "43104120",
+        "title": "Sequential digital cognitive screening and plasma biomarkers for detection of Alzheimer's disease.",
+        "journal": "Nature aging",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43104120/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43102296",
         "title": "Detection of Alzheimer's Disease and Related Dementia Biomarkers In Vitreous Humor Using Single-Molecule Array Assays.",
@@ -268,19 +278,59 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43096312/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43094361",
-        "title": "Longitudinal trajectories of plasma biomarkers, amyloid-β burden and cognitive decline in Alzheimer's disease.",
-        "journal": "Brain : a journal of neurology",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43094361/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "prev": [
+      {
+        "pmid": "43105480",
+        "title": "Dietary patterns and the prevention of non-communicable diseases in aging populations: a narrative review of evidence, mechanisms, and clinical implications.",
+        "journal": "Frontiers in public health",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43105480/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43105289",
+        "title": "Associations between the American Heart Association's Life's Essential 8 and cardiovascular, cognitive and mortality outcomes: A systematic review and meta-analysis.",
+        "journal": "International journal of cardiology. Car",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43105289/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43104829",
+        "title": "Neutrophil-to-lymphocyte ratio, not C-reactive protein, is associated with midlife cognition.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43104829/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43104687",
+        "title": "Resident Outcomes of Homelike Models of Care in Long Term Care: A Retrospective Propensity-Score Matched Comparative Cohort Study.",
+        "journal": "Australasian journal on ageing",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43104687/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43103470",
+        "title": "APOE Genotype Modifies Associations of Macronutrient Parameters with Cognitive Change: 15-Year Follow-up of the SNAC-K Cohort.",
+        "journal": "The American journal of clinical nutriti",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43103470/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43102866",
         "title": "Mechanisms of mindfulness in early-stage Alzheimer's disease.",
@@ -308,56 +358,6 @@
         "year": "2026",
         "month": "11",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43101919/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43101515",
-        "title": "Measurement fidelity and the liver-brain axis in MASLD: reappraising the evidence linking hepatic fibrosis to incident dementia.",
-        "journal": "Frontiers in medicine",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43101515/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43100825",
-        "title": "Longitudinal Alzheimer's Disease Classification from 2.5D MRI and Clinical Data via Adaptive Gated Fusion.",
-        "journal": "Research square",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43100825/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43100495",
-        "title": "Modifiable and Context-Specific Factors Associated with Dementia in the Democratic Republic of the Congo: A Community-Derived Cross-Sectional Study.",
-        "journal": "medRxiv : the preprint server for health",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43100495/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43100320",
-        "title": "Diffusion-based vertex-wise connectomics encodes individual differences in cognition, affect and pathology.",
-        "journal": "medRxiv : the preprint server for health",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43100320/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43100288",
-        "title": "Plasma Proteomic Identifies GDF15 as a Candidate Lithium Treatment Response Biomarker in Mild Cognitive Impairment: A Secondary Analysis of the LATTICE Randomized Clinical Trial.",
-        "journal": "medRxiv : the preprint server for health",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43100288/",
         "zh": "",
         "evidence": "OTHER"
       }
