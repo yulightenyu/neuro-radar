@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T05:30:17.496933Z",
+  "updated": "2026-11-29T19:54:47.094111Z",
   "feeds": [
     {
       "id": "drug",
@@ -118,6 +118,16 @@
     ],
     "mech": [
       {
+        "pmid": "43107221",
+        "title": "Emerging Roles of microRNAs in Alzheimer's Disease and Their Regulation by Natural Compounds.",
+        "journal": "Drug design, development and therapy",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43107221/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
         "pmid": "43106157",
         "title": "A precision acetate-producing probiotic alters brain metabolism, reduces neuroinflammation, and modifies brain gene expression in pre-symptomatic APOE4 mice.",
         "journal": "Gut microbes",
@@ -186,19 +196,29 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43100090/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43099878",
-        "title": "Reagentless, Wash-Free Multiplexed Analysis of Plasma Biomarkers for Alzheimer's Disease Diagnosis via an Antibody-Based Molecular Pendulum.",
-        "journal": "ACS sensors",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43099878/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "dx": [
+      {
+        "pmid": "43107365",
+        "title": "Barriers and enablers to implementing a blood-based biomarker for Alzheimer's disease in a UK clinical trial.",
+        "journal": "Alzheimer's &amp; dementia (Amsterdam, N",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43107365/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43106495",
+        "title": "Blood- and MRI-Based Biomarkers for Characterizing Mixed Dementia in Clinical Cohorts.",
+        "journal": "Annals of clinical and translational neu",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43106495/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43104120",
         "title": "Sequential digital cognitive screening and plasma biomarkers for detection of Alzheimer's disease.",
@@ -256,26 +276,6 @@
         "year": "2026",
         "month": "11",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43099825/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43097483",
-        "title": "A generalizable fit-for-purpose workflow for multiplex targeted mass-spectrometry of protein-based blood biomarkers: validation and clinical application to neurodegenerative diseases in a 400-patient cohort.",
-        "journal": "Clinical chemistry and laboratory medici",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43097483/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43096312",
-        "title": "Symptom-Guided Blood Biomarker Testing for Alzheimer's Disease.",
-        "journal": "Dementia and geriatric cognitive disorde",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43096312/",
         "zh": "",
         "evidence": "OTHER"
       }
@@ -364,6 +364,16 @@
     ],
     "intro": [
       {
+        "pmid": "43107221",
+        "title": "Emerging Roles of microRNAs in Alzheimer's Disease and Their Regulation by Natural Compounds.",
+        "journal": "Drug design, development and therapy",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43107221/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
         "pmid": "43048173",
         "title": "Interferon-induced transmembrane protein 3 (IFITM3) as a neuroimmune regulator in Alzheimer's disease: emerging roles in astrocyte activation and pathological signaling.",
         "journal": "Frontiers in immunology",
@@ -430,16 +440,6 @@
         "year": "2026",
         "month": "11",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43000671/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "42986976",
-        "title": "Obesity pharmacotherapies and cognition.",
-        "journal": "Science (New York, N.Y.)",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/42986976/",
         "zh": "",
         "evidence": "OTHER"
       }
