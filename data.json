@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T19:54:47.094111Z",
+  "updated": "2026-11-30T06:01:24.983281Z",
   "feeds": [
     {
       "id": "drug",
@@ -118,6 +118,16 @@
     ],
     "mech": [
       {
+        "pmid": "43107727",
+        "title": "Indole-3-Carbinol Confers Neuroprotection Against AlCl3-Induced Alzheimer's Disease-Like Pathology by Attenuating Amyloidogenesis, Oxidative Stress, and Neuroinflammation.",
+        "journal": "Frontiers in bioscience (Landmark editio",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43107727/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
         "pmid": "43107221",
         "title": "Emerging Roles of microRNAs in Alzheimer's Disease and Their Regulation by Natural Compounds.",
         "journal": "Drug design, development and therapy",
@@ -186,19 +196,19 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43102296/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43100090",
-        "title": "Docosahexaenoic acid and Alzheimer's disease: a systematic review.",
-        "journal": "Folia neuropathologica",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43100090/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "dx": [
+      {
+        "pmid": "43107664",
+        "title": "Brain-derived and total plasma p-tau217 diverge with comorbidity in Down syndrome.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43107664/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43107365",
         "title": "Barriers and enablers to implementing a blood-based biomarker for Alzheimer's disease in a UK clinical trial.",
@@ -266,16 +276,6 @@
         "year": "2026",
         "month": "11",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43099878/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43099825",
-        "title": "Longitudinal plasma p-tau217 and proteomic correlates of lecanemab pharmacodynamic response in a real-world Chinese Alzheimer's disease cohort.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43099825/",
         "zh": "",
         "evidence": "OTHER"
       }
