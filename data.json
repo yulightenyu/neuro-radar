@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T06:01:24.983281Z",
+  "updated": "2026-12-01T00:57:28.782816Z",
   "feeds": [
     {
       "id": "drug",
@@ -35,6 +35,16 @@
   ],
   "items": {
     "drug": [
+      {
+        "pmid": "43109615",
+        "title": "Human Preclinical Blood-Brain Barrier Model Reveals Surface Chemistry-Dependent Permeability of Glucose-Derived Carbon Quantum Dots with Antiamyloid Activity.",
+        "journal": "ACS applied materials &amp; interfaces",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43109615/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43105079",
         "title": "Bayesian reappraisal of favorable anti-amyloid trials in Alzheimer's disease: updating the cumulative evidence.",
@@ -104,19 +114,59 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43005561/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "42995156",
-        "title": "Lecanemab in Singapore: Appropriate use recommendations for early Alzheimer's disease.",
-        "journal": "Annals of the Academy of Medicine, Singa",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/42995156/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "mech": [
+      {
+        "pmid": "43112266",
+        "title": "Post-translational modifications in the brain are critical contributors to Alzheimer's disease neuropathology and cognitive decline.",
+        "journal": "PloS one",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43112266/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43111475",
+        "title": "Neurotropic HSV-1 infection-derived Trojan exosomes in Alzheimer's disease: Emerging links between Extracellular vesicles and Neurodegeneration.",
+        "journal": "Journal of neurovirology",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43111475/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43110439",
+        "title": "Integrative Proteogenomics and Mendelian Randomization Analysis Identified Plasma Druggable Proteins in Alzheimer's Disease.",
+        "journal": "CNS neuroscience &amp; therapeutics",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43110439/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43108244",
+        "title": "A marine-derived neuroprotective butylparaben analog attenuates excitotoxic and Alzheimer's disease-associated pathology.",
+        "journal": "Molecular biomedicine",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43108244/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43108134",
+        "title": "Intruding delta waves during REM sleep are associated with tau, amyloid, and forgetting in aging.",
+        "journal": "Nature communications",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43108134/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43107727",
         "title": "Indole-3-Carbinol Confers Neuroprotection Against AlCl3-Induced Alzheimer's Disease-Like Pathology by Attenuating Amyloidogenesis, Oxidative Stress, and Neuroinflammation.",
@@ -146,59 +196,49 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43106157/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43104980",
-        "title": "Peripheral T- and B-cell immune signatures in early Alzheimer's disease.",
-        "journal": "Frontiers in immunology",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43104980/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43104223",
-        "title": "In Vitro and In Vivo Evaluation of the Neuroprotective Effects of Methanolic Bark Extract of Aporosa cardiosperma in Experimental Models Relevant to Alzheimer's Disease.",
-        "journal": "Molecular neurobiology",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43104223/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43102606",
-        "title": "Relative tracer delivery from [18F]MK6240 PET imaging as a perfusion-sensitive biomarker across aging and clinically defined cognitive impairment.",
-        "journal": "European journal of nuclear medicine and",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43102606/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43102569",
-        "title": "Interaction effects of nucleus basalis of Meynert atrophy and glymphatic dysfunction with tau deposition across the Alzheimer's disease continuum: a multimodal PET/MR study.",
-        "journal": "European journal of nuclear medicine and",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43102569/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43102296",
-        "title": "Detection of Alzheimer's Disease and Related Dementia Biomarkers In Vitreous Humor Using Single-Molecule Array Assays.",
-        "journal": "Journal of visualized experiments : JoVE",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43102296/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "dx": [
+      {
+        "pmid": "43110744",
+        "title": "Negative differential resistance biomarker sensors based on MoS2-liquid heterojunctions.",
+        "journal": "Biosensors &amp; bioelectronics",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43110744/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43109805",
+        "title": "Associations Between Activities of Daily Living and Alzheimer's Disease-related Fluid Biomarkers: A Systematic Review.",
+        "journal": "The American journal of geriatric psychi",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43109805/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43108943",
+        "title": "Blood-Based Biomarkers for Alzheimer's Disease: Advances in Peripheral Biomarkers for Early Diagnosis and Disease Monitoring.",
+        "journal": "Journal of central nervous system diseas",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43108943/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43108078",
+        "title": "Optimal amyloid and tau CSF biomarkers for the detection of amyloid and tau PET positivity in a memory clinic population.",
+        "journal": "Alzheimer's research &amp; therapy",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43108078/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43107664",
         "title": "Brain-derived and total plasma p-tau217 diverge with comorbidity in Down syndrome.",
@@ -238,49 +278,69 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43104120/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43102296",
-        "title": "Detection of Alzheimer's Disease and Related Dementia Biomarkers In Vitreous Humor Using Single-Molecule Array Assays.",
-        "journal": "Journal of visualized experiments : JoVE",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43102296/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43100617",
-        "title": "PROGMF: Progressive Multimodal Fusion and Representation Learning for Incomplete Neuroimaging Data.",
-        "journal": "bioRxiv : the preprint server for biolog",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43100617/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43100429",
-        "title": "Plasma Alzheimer's assays agree on level but much less on individual rates of change.",
-        "journal": "medRxiv : the preprint server for health",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43100429/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43099878",
-        "title": "Reagentless, Wash-Free Multiplexed Analysis of Plasma Biomarkers for Alzheimer's Disease Diagnosis via an Antibody-Based Molecular Pendulum.",
-        "journal": "ACS sensors",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43099878/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "prev": [
+      {
+        "pmid": "43112074",
+        "title": "Oral biofilm-mediated periodontal disease and neurological disorders: A narrative review of associations.",
+        "journal": "Medicine",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43112074/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43111902",
+        "title": "Implementation of a standardized Video-based Asynchronous Neurological Examination (VANE) in a multi-center observational study of Alzheimer's disease (AD) and AD related dementias.",
+        "journal": "Neuroepidemiology",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43111902/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43110439",
+        "title": "Integrative Proteogenomics and Mendelian Randomization Analysis Identified Plasma Druggable Proteins in Alzheimer's Disease.",
+        "journal": "CNS neuroscience &amp; therapeutics",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43110439/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43110313",
+        "title": "New-onset osteoporosis and cognitive trajectories in middle-aged and older adults: A longitudinal mixed effects analysis of two cohorts.",
+        "journal": "Bone",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43110313/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43109223",
+        "title": "Prevalent Stroke, Fatigue, and Incident Dementia Risk in the UK Biobank.",
+        "journal": "Cerebrovascular diseases (Basel, Switzer",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43109223/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43109204",
+        "title": "Sleep Health for Possible Dementia Prevention: Epidemiological Evidence and Mechanisms.",
+        "journal": "Hypertension (Dallas, Tex. : 1979)",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43109204/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43105480",
         "title": "Dietary patterns and the prevention of non-communicable diseases in aging populations: a narrative review of evidence, mechanisms, and clinical implications.",
@@ -298,66 +358,6 @@
         "year": "2026",
         "month": "11",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43105289/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43104829",
-        "title": "Neutrophil-to-lymphocyte ratio, not C-reactive protein, is associated with midlife cognition.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43104829/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43104687",
-        "title": "Resident Outcomes of Homelike Models of Care in Long Term Care: A Retrospective Propensity-Score Matched Comparative Cohort Study.",
-        "journal": "Australasian journal on ageing",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43104687/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43103470",
-        "title": "APOE Genotype Modifies Associations of Macronutrient Parameters with Cognitive Change: 15-Year Follow-up of the SNAC-K Cohort.",
-        "journal": "The American journal of clinical nutriti",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43103470/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43102866",
-        "title": "Mechanisms of mindfulness in early-stage Alzheimer's disease.",
-        "journal": "Journal of Alzheimer's disease : JAD",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43102866/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43101943",
-        "title": "Development and external validation of SHARP-WA: A later-life dementia risk prediction model for community-dwelling older women.",
-        "journal": "Journal of Alzheimer's disease : JAD",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43101943/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43101919",
-        "title": "Lower estimated basal metabolic rate is associated with Alzheimer's disease in a memory clinic population: A cross-sectional study.",
-        "journal": "Journal of Alzheimer's disease : JAD",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43101919/",
         "zh": "",
         "evidence": "OTHER"
       }
@@ -404,6 +404,16 @@
         "evidence": "OTHER"
       },
       {
+        "pmid": "43026126",
+        "title": "Transdiagnostic Mechanisms Underlying Nonaffective Psychosis: A Role for Hippocampal Networks?",
+        "journal": "The American journal of geriatric psychi",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43026126/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
         "pmid": "43024124",
         "title": "PPARγ at the Nexus of Lipid Metabolism and Neuroinflammation in Alzheimer's Disease: A Longitudinal Multi-omics Analysis.",
         "journal": "Journal of molecular neuroscience : MN",
@@ -430,16 +440,6 @@
         "year": "2026",
         "month": "11",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43010123/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43000671",
-        "title": "SFRP1 as a therapeutic target in Alzheimer's disease: a druggable molecule involved in amyloid, synaptic, and inflammatory pathology.",
-        "journal": "Expert opinion on therapeutic targets",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43000671/",
         "zh": "",
         "evidence": "OTHER"
       }
