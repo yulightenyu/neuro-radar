@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T00:57:28.782816Z",
+  "updated": "2026-12-02T10:03:03.286697Z",
   "feeds": [
     {
       "id": "drug",
@@ -35,6 +35,16 @@
   ],
   "items": {
     "drug": [
+      {
+        "pmid": "43114784",
+        "title": "An estimate of cost-effectiveness of delayed Alzheimer disease progression with lecanemab and donanemab.",
+        "journal": "Journal of managed care &amp; specialty ",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43114784/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43109615",
         "title": "Human Preclinical Blood-Brain Barrier Model Reveals Surface Chemistry-Dependent Permeability of Glucose-Derived Carbon Quantum Dots with Antiamyloid Activity.",
@@ -104,19 +114,79 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43040625/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43005561",
-        "title": "Microglia in Alzheimer's disease: from pathogenic mechanisms to therapeutic targeting.",
-        "journal": "Frontiers in immunology",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43005561/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "mech": [
+      {
+        "pmid": "43118263",
+        "title": "PLCγ2 activity links TREM2 activation to the endocannabinoid system but not to prostaglandin production in human iPSC-derived microglia.",
+        "journal": "Science signaling",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43118263/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43118238",
+        "title": "GEM as a glia-linked vascular response candidate in Alzheimer's disease: Multi-layer transcriptomic integration of the human temporal cortex.",
+        "journal": "PloS one",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43118238/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43117592",
+        "title": "tRNA-Derived Small RNAs in Alzheimer's Disease: Interpreting Fragmented Observations Through a Stress-Translation Framework.",
+        "journal": "Cellular and molecular neurobiology",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43117592/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43117225",
+        "title": "Visualizing Mitochondrial H2O2 Dynamics Reveals Oxidative Stress-Associated Microglial Changes during Alzheimer's Disease Progression.",
+        "journal": "Analytical chemistry",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43117225/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43114583",
+        "title": "Preclinical treatment and predictive genetic testing in face of biological disease-targeted therapies: a survey report from the Dominantly Inherited Alzheimer Network cohort in Germany.",
+        "journal": "Alzheimer's research &amp; therapy",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43114583/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43113943",
+        "title": "Neuroimmune Crosstalk Between Periodontitis and Alzheimer's Disease Revealed by Single-Nucleus and Single-Cell Transcriptomics.",
+        "journal": "Cellular and molecular neurobiology",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43113943/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43113541",
+        "title": "FAD mutants suppress VEGFR2 dimerization reducing angiogenesis and neuroprotection.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43113541/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43112266",
         "title": "Post-translational modifications in the brain are critical contributors to Alzheimer's disease neuropathology and cognitive decline.",
@@ -126,79 +196,29 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43112266/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43111475",
-        "title": "Neurotropic HSV-1 infection-derived Trojan exosomes in Alzheimer's disease: Emerging links between Extracellular vesicles and Neurodegeneration.",
-        "journal": "Journal of neurovirology",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43111475/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43110439",
-        "title": "Integrative Proteogenomics and Mendelian Randomization Analysis Identified Plasma Druggable Proteins in Alzheimer's Disease.",
-        "journal": "CNS neuroscience &amp; therapeutics",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43110439/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43108244",
-        "title": "A marine-derived neuroprotective butylparaben analog attenuates excitotoxic and Alzheimer's disease-associated pathology.",
-        "journal": "Molecular biomedicine",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43108244/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43108134",
-        "title": "Intruding delta waves during REM sleep are associated with tau, amyloid, and forgetting in aging.",
-        "journal": "Nature communications",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43108134/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43107727",
-        "title": "Indole-3-Carbinol Confers Neuroprotection Against AlCl3-Induced Alzheimer's Disease-Like Pathology by Attenuating Amyloidogenesis, Oxidative Stress, and Neuroinflammation.",
-        "journal": "Frontiers in bioscience (Landmark editio",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43107727/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43107221",
-        "title": "Emerging Roles of microRNAs in Alzheimer's Disease and Their Regulation by Natural Compounds.",
-        "journal": "Drug design, development and therapy",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43107221/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43106157",
-        "title": "A precision acetate-producing probiotic alters brain metabolism, reduces neuroinflammation, and modifies brain gene expression in pre-symptomatic APOE4 mice.",
-        "journal": "Gut microbes",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43106157/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "dx": [
+      {
+        "pmid": "43118713",
+        "title": "Type 2 diabetes, blood-based Alzheimer's disease biomarkers, and dementia risk: a population-based study.",
+        "journal": "EBioMedicine",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43118713/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43113144",
+        "title": "Exploratory diagnostic and cognitive stratification value of cutaneous phosphorylated α-synuclein and tau217 in Parkinson's disease and multiple system atrophy.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "11",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43113144/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43110744",
         "title": "Negative differential resistance biomarker sensors based on MoS2-liquid heterojunctions.",
@@ -258,29 +278,29 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43107365/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43106495",
-        "title": "Blood- and MRI-Based Biomarkers for Characterizing Mixed Dementia in Clinical Cohorts.",
-        "journal": "Annals of clinical and translational neu",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43106495/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43104120",
-        "title": "Sequential digital cognitive screening and plasma biomarkers for detection of Alzheimer's disease.",
-        "journal": "Nature aging",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43104120/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "prev": [
+      {
+        "pmid": "43116770",
+        "title": "Cost-effectiveness of multidomain lifestyle intervention for dementia prevention with cardiovascular benefits: a health economic evaluation of the FINGER project.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43116770/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43116159",
+        "title": "Exercise initiated in early life promotes cognitive resilience and prevents neurodegeneration.",
+        "journal": "Sports medicine and health science",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43116159/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43112074",
         "title": "Oral biofilm-mediated periodontal disease and neurological disorders: A narrative review of associations.",
@@ -316,7 +336,7 @@
         "title": "New-onset osteoporosis and cognitive trajectories in middle-aged and older adults: A longitudinal mixed effects analysis of two cohorts.",
         "journal": "Bone",
         "year": "2026",
-        "month": "11",
+        "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43110313/",
         "zh": "",
         "evidence": "OTHER"
@@ -340,29 +360,19 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43109204/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43105480",
-        "title": "Dietary patterns and the prevention of non-communicable diseases in aging populations: a narrative review of evidence, mechanisms, and clinical implications.",
-        "journal": "Frontiers in public health",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43105480/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43105289",
-        "title": "Associations between the American Heart Association's Life's Essential 8 and cardiovascular, cognitive and mortality outcomes: A systematic review and meta-analysis.",
-        "journal": "International journal of cardiology. Car",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43105289/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "intro": [
+      {
+        "pmid": "43117592",
+        "title": "tRNA-Derived Small RNAs in Alzheimer's Disease: Interpreting Fragmented Observations Through a Stress-Translation Framework.",
+        "journal": "Cellular and molecular neurobiology",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43117592/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43107221",
         "title": "Emerging Roles of microRNAs in Alzheimer's Disease and Their Regulation by Natural Compounds.",
@@ -430,16 +440,6 @@
         "year": "2026",
         "month": "11",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43021380/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43010123",
-        "title": "AI-Integrated multimodal neuroimaging in Alzheimer's disease: toward biologically informed precision diagnostics.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43010123/",
         "zh": "",
         "evidence": "OTHER"
       }
