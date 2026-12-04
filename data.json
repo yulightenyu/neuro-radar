@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T14:26:18.597338Z",
+  "updated": "2026-12-04T12:52:43.574425Z",
   "feeds": [
     {
       "id": "drug",
@@ -118,6 +118,26 @@
     ],
     "mech": [
       {
+        "pmid": "43129538",
+        "title": "The skull marrow-meningeal immune circuit in Alzheimer's disease: local hematopoietic remodeling and context-dependent neuroimmune functions.",
+        "journal": "Frontiers in immunology",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43129538/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43129005",
+        "title": "ApoE and gut-microbiome interplay: implications for atherosclerosis and Alzheimer's disease.",
+        "journal": "Frontiers in endocrinology",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43129005/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
         "pmid": "43127067",
         "title": "The potential role of p-tau205 in Alzheimer's disease: Where does it fit in the biomarker landscape?",
         "journal": "Neurological sciences : official journal",
@@ -176,29 +196,59 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43123446/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43122730",
-        "title": "Epiberberine ameliorates learning and memory dysfunction in Alzheimer's disease mouse by inactivating PI3K/AKT signaling.",
-        "journal": "General physiology and biophysics",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43122730/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43122228",
-        "title": "A CBS3-targeting direct AMPK activator ameliorates Alzheimer's disease pathology and cognitive decline.",
-        "journal": "International journal of biological scie",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43122228/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "dx": [
+      {
+        "pmid": "43133797",
+        "title": "Plasma biomarkers to detect and grade autopsy confirmed Alzheimer's disease neuropathology.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43133797/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43133549",
+        "title": "Plasma Aβ42/Aβ40 predicts longitudinal amyloid pathology and clinical progression in amyloid-PET negative individuals with subjective cognitive decline.",
+        "journal": "Alzheimer's research &amp; therapy",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43133549/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43131045",
+        "title": "Rationale, Design, and Cohort Characteristics of a Dutch Family-Based Biobank Resource for Dementia Research.",
+        "journal": "JAMA network open",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43131045/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43129868",
+        "title": "Diagnostic concordance of cerebrospinal fluid biomarkers with PET imaging in Alzheimer's disease and mild cognitive impairment.",
+        "journal": "Journal of Alzheimer's disease : JAD",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43129868/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43129796",
+        "title": "Longitudinal Multiomics Analysis of Cerebrospinal Fluid Identifies Amyloid- and Tau-Independent Pathways Associated with Cognitive Impairment.",
+        "journal": "Journal of clinical medicine (Chesterton",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43129796/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43127970",
         "title": "FastHisto: A Fast Blockface Fluorescence Imaging and Atlas-Guided Quantification Pipeline for Far-Red E2-Crimson Expression in Mouse Brain.",
@@ -228,136 +278,86 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43126283/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43124363",
-        "title": "Raspberry-Mimic Immunomagnetic Nanoparticles for Specific Capture of Neuronal-Enriched Extracellular Vesicles for Accurate Alzheimer's Disease Diagnosis.",
-        "journal": "Analytical chemistry",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43124363/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43120171",
-        "title": "Cognitive stage-adapted amyloid PET thresholds for plasma p-Tau217 testing.",
-        "journal": "European journal of nuclear medicine and",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43120171/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43118713",
-        "title": "Type 2 diabetes, blood-based Alzheimer's disease biomarkers, and dementia risk: a population-based study.",
-        "journal": "EBioMedicine",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43118713/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43113144",
-        "title": "Exploratory diagnostic and cognitive stratification value of cutaneous phosphorylated α-synuclein and tau217 in Parkinson's disease and multiple system atrophy.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43113144/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43110744",
-        "title": "Negative differential resistance biomarker sensors based on MoS2-liquid heterojunctions.",
-        "journal": "Biosensors &amp; bioelectronics",
-        "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43110744/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "prev": [
       {
-        "pmid": "43127591",
-        "title": "Mortality-trained MRI brain age acceleration mediates sex-specific associations between health-related phenotypes and incident dementia.",
-        "journal": "Journal of translational medicine",
+        "pmid": "43133549",
+        "title": "Plasma Aβ42/Aβ40 predicts longitudinal amyloid pathology and clinical progression in amyloid-PET negative individuals with subjective cognitive decline.",
+        "journal": "Alzheimer's research &amp; therapy",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43127591/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43133549/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43126475",
-        "title": "Heat-related illness and the risk of Alzheimer's disease among older adults in Japan: a nested case-control study using the LIFE Study.",
-        "journal": "Age and ageing",
+        "pmid": "43133423",
+        "title": "Hippocampal tACS delivered at 40 Hz attenuates VTA dopamine neuron degeneration and neuropathology in a mouse model of Alzheimer's disease.",
+        "journal": "Alzheimer's research &amp; therapy",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43126475/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43133423/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43126283",
-        "title": "Type 2 Diabetes Mellitus and Alzheimer's Disease: A Critical Review of Glymphatic Dysfunction as a Potential Contributing Pathway.",
-        "journal": "Brain research bulletin",
+        "pmid": "43133036",
+        "title": "Dual-Time-Point [18F]Flutemetamol PET/CT as a Combined Perfusion-Amyloid Biomarker in Amnestic Mild Cognitive Impairment: A 3-Year Longitudinal Analysis.",
+        "journal": "Molecular imaging and biology",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43126283/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43133036/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43125932",
-        "title": "Cardiovascular- kidney- metabolic syndrome, dementia, and benefits of adherence to an integrated healthy lifestyle: a prospective cohort study of UK biobank.",
+        "pmid": "43132746",
+        "title": "Microglia-specific ablation of Apoe induces Apoc1 expression and reduces synaptic amyloid load in a mouse model of Alzheimer's disease.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43132746/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43132740",
+        "title": "Incidence and correlates of mild cognitive impairment, Alzheimer's disease, and related dementias among post-9/11 veterans: Findings from the Millennium Cohort Study.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43132740/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43131837",
+        "title": "The glymphatic-meningeal lymphatic axis: A new frontier in brain immune surveillance and disease.",
+        "journal": "Journal of neuroimmunology",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43131837/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43131655",
+        "title": "Associations of resilience and sleep quality on work-caregiving conflict in working family caregivers of persons with dementia: a longitudinal analysis.",
         "journal": "Geriatric nursing (New York, N.Y.)",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43125932/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43131655/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43125586",
-        "title": "Temporal Trends in the Incidence and Excess Risk of Dementia After Stroke.",
-        "journal": "Neurology",
+        "pmid": "43130598",
+        "title": "How diet affects brain connectivity, cognitive function and mood: a systematic review.",
+        "journal": "Nutritional neuroscience",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43125586/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43124246",
-        "title": "Sodium channel blockers are associated with reduced dementia risk in late-onset unexplained epilepsy.",
-        "journal": "Science translational medicine",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43124246/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43121514",
-        "title": "Development of the SENSE Network Sensory Aging Databank: a global resource for sensory and cognitive aging research.",
-        "journal": "Frontiers in epidemiology",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43121514/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43121295",
-        "title": "Multimodal risk stratification of postoperative delirium in elderly hip fracture patients using nursing data and preoperative CT atrophy markers: model development and exploratory implementation evaluation.",
-        "journal": "Frontiers in medicine",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43121295/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43130598/",
         "zh": "",
         "evidence": "OTHER"
       }
