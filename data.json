@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T19:51:41.432103Z",
+  "updated": "2026-12-06T05:43:11.680441Z",
   "feeds": [
     {
       "id": "drug",
@@ -200,6 +200,26 @@
     ],
     "dx": [
       {
+        "pmid": "43141595",
+        "title": "Protocol for the Alzheimer's disease diagnosis and plasma p-tau217 (ADAPT) randomized controlled trial.",
+        "journal": "Alzheimer's &amp; dementia (Amsterdam, N",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43141595/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43140876",
+        "title": "Diagnostic Performance of a Plasma Biomarker Panel for Alzheimer's Disease and Other Dementias in a Large Chinese Cohort.",
+        "journal": "MedComm",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43140876/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
         "pmid": "43138461",
         "title": "Carbon Nanodots Modulate Copper, Oxidative Stress, and Amyloid for Alzheimer's Therapy.",
         "journal": "ACS nano",
@@ -258,29 +278,59 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43137146/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137132",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137132/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137100",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137100/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "prev": [
+      {
+        "pmid": "43142973",
+        "title": "Park access, population density, and dementia risk among older adults: the JAGES longitudinal cohort study.",
+        "journal": "Archives of gerontology and geriatrics",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43142973/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43142415",
+        "title": "Metabolic signature of Mediterranean diet adherence and risk of dementia: a prospective analysis in the UK Biobank cohort.",
+        "journal": "European journal of nutrition",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43142415/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43142409",
+        "title": "Connectivity-constrained progression of tau pathology in humans: A structured evidence synthesis of neuroimaging studies.",
+        "journal": "European journal of nuclear medicine and",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43142409/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43140930",
+        "title": "Optimizing the Gut Microbiome for Neurological Health: Translational Insights and Therapeutic Strategies in Aging.",
+        "journal": "Global advances in integrative medicine ",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43140930/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43140862",
+        "title": "Thiazide diuretics as a potential drug class for dementia repurposing trials. Evidence from clinical, research and genetic data.",
+        "journal": "Cerebral circulation - cognition and beh",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43140862/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43137587",
         "title": "Abstract Supplement: Basic Science and Pathogenesis.",
@@ -308,56 +358,6 @@
         "year": "2026",
         "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43137467/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137462",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137462/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137420",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137420/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137407",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137407/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137400",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137400/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137374",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137374/",
         "zh": "",
         "evidence": "OTHER"
       }
