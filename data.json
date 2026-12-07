@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T19:51:30.446581Z",
+  "updated": "2026-12-07T06:04:21.636671Z",
   "feeds": [
     {
       "id": "drug",
@@ -118,87 +118,107 @@
     ],
     "mech": [
       {
-        "pmid": "43129538",
-        "title": "The skull marrow-meningeal immune circuit in Alzheimer's disease: local hematopoietic remodeling and context-dependent neuroimmune functions.",
-        "journal": "Frontiers in immunology",
+        "pmid": "43137861",
+        "title": "STAT1-Mediated Transcription of Neuronatin Aggravates Cognitive Dysfunction in Alzheimer's Disease by Triggering Neuronal Damage and Calcium Overload.",
+        "journal": "Applied biochemistry and biotechnology",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43129538/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43137861/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43129005",
-        "title": "ApoE and gut-microbiome interplay: implications for atherosclerosis and Alzheimer's disease.",
-        "journal": "Frontiers in endocrinology",
+        "pmid": "43137598",
+        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43129005/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43137598/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43127067",
-        "title": "The potential role of p-tau205 in Alzheimer's disease: Where does it fit in the biomarker landscape?",
-        "journal": "Neurological sciences : official journal",
+        "pmid": "43137589",
+        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43127067/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43137589/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43127061",
-        "title": "Hemispheric tau asymmetry in Alzheimer's disease and its associations with accelerated clinical progression and tau accumulation.",
-        "journal": "European journal of nuclear medicine and",
+        "pmid": "43137572",
+        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43127061/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43137572/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43126648",
-        "title": "A New Dimension in Alzheimer's Disease Modeling: 3D Cell Cultures as Emerging Platforms for Therapeutic Screening.",
-        "journal": "The European journal of neuroscience",
+        "pmid": "43137569",
+        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43126648/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43137569/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43124246",
-        "title": "Sodium channel blockers are associated with reduced dementia risk in late-onset unexplained epilepsy.",
-        "journal": "Science translational medicine",
+        "pmid": "43137562",
+        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43124246/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43137562/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43124189",
-        "title": "CXCL14 orchestrates astrocyte-microglia cross-talk to promote amyloid plaque clearance in Alzheimer's disease.",
-        "journal": "Science advances",
+        "pmid": "43137561",
+        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43124189/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43137561/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43123446",
-        "title": "Functional Mismatch in the Brain Clearance Network in Alzheimer's Disease: Glymphatic-Meningeal Lymphatic Coupling and Translational Targets.",
-        "journal": "Molecular neurobiology",
+        "pmid": "43137545",
+        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43123446/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43137545/",
         "zh": "",
         "evidence": "OTHER"
       }
     ],
     "dx": [
+      {
+        "pmid": "43144964",
+        "title": "Australian dementia network trial-ready cohort: procedures and cohort characterisation.",
+        "journal": "Internal medicine journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43144964/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43142461",
+        "title": "Longitudinal changes in tau burden and brain function during lecanemab treatment in Alzheimer's disease: a multimodal PET and rs-fMRI study.",
+        "journal": "Journal of neurology",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43142461/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43141595",
         "title": "Protocol for the Alzheimer's disease diagnosis and plasma p-tau217 (ADAPT) randomized controlled trial.",
@@ -230,6 +250,16 @@
         "evidence": "OTHER"
       },
       {
+        "pmid": "43137368",
+        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43137368/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
         "pmid": "43137279",
         "title": "Abstract Supplement: Basic Science and Pathogenesis.",
         "journal": "Alzheimer's &amp; dementia : the journal",
@@ -248,39 +278,19 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43137234/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137182",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137182/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137164",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137164/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137146",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137146/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "prev": [
+      {
+        "pmid": "43144964",
+        "title": "Australian dementia network trial-ready cohort: procedures and cohort characterisation.",
+        "journal": "Internal medicine journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43144964/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43142973",
         "title": "Park access, population density, and dementia risk among older adults: the JAGES longitudinal cohort study.",
@@ -350,96 +360,86 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43137498/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137467",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137467/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "intro": [
       {
-        "pmid": "43126648",
-        "title": "A New Dimension in Alzheimer's Disease Modeling: 3D Cell Cultures as Emerging Platforms for Therapeutic Screening.",
-        "journal": "The European journal of neuroscience",
+        "pmid": "43137482",
+        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43126648/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43137482/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43117592",
-        "title": "tRNA-Derived Small RNAs in Alzheimer's Disease: Interpreting Fragmented Observations Through a Stress-Translation Framework.",
-        "journal": "Cellular and molecular neurobiology",
+        "pmid": "43137447",
+        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43117592/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43137447/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43107221",
-        "title": "Emerging Roles of microRNAs in Alzheimer's Disease and Their Regulation by Natural Compounds.",
-        "journal": "Drug design, development and therapy",
+        "pmid": "43137440",
+        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43107221/",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43137440/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43048173",
-        "title": "Interferon-induced transmembrane protein 3 (IFITM3) as a neuroimmune regulator in Alzheimer's disease: emerging roles in astrocyte activation and pathological signaling.",
-        "journal": "Frontiers in immunology",
+        "pmid": "43137366",
+        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43048173/",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43137366/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43035305",
-        "title": "[Research progress on early biomarkers of Alzheimer's disease].",
-        "journal": "Zhonghua yu fang yi xue za zhi [Chinese ",
+        "pmid": "43137188",
+        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43035305/",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43137188/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43030106",
-        "title": "A Scoping Review of Creatine Supplementation in Alzheimer's Disease: Evidence from Preclinical and Clinical Studies.",
-        "journal": "Nutrients",
+        "pmid": "43137157",
+        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43030106/",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43137157/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43026126",
-        "title": "Transdiagnostic Mechanisms Underlying Nonaffective Psychosis: A Role for Hippocampal Networks?",
-        "journal": "The American journal of geriatric psychi",
+        "pmid": "43137101",
+        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43026126/",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43137101/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43024124",
-        "title": "PPARγ at the Nexus of Lipid Metabolism and Neuroinflammation in Alzheimer's Disease: A Longitudinal Multi-omics Analysis.",
-        "journal": "Journal of molecular neuroscience : MN",
+        "pmid": "43137021",
+        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
-        "month": "11",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43024124/",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43137021/",
         "zh": "",
         "evidence": "OTHER"
       }
