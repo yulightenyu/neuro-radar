@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T01:13:07.491696Z",
+  "updated": "2026-12-08T23:04:16.669329Z",
   "feeds": [
     {
       "id": "drug",
@@ -35,6 +35,16 @@
   ],
   "items": {
     "drug": [
+      {
+        "pmid": "43150900",
+        "title": "Donanemab exposure-response including TRAILBLAZER-ALZ 6 and long-term off-treatment data from TRAILBLAZER-ALZ 2.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43150900/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43137561",
         "title": "Abstract Supplement: Basic Science and Pathogenesis.",
@@ -104,19 +114,69 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43136548/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43136542",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43136542/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "mech": [
+      {
+        "pmid": "43153068",
+        "title": "Histone Post-Translational Modifications at the Metabolism-Chromatin Interface: Reprogramming of Neuroinflammation in Alzheimer's Disease.",
+        "journal": "Cellular and molecular neurobiology",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43153068/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43152492",
+        "title": "Meta-analysis of glucose metabolism across Alzheimer's, Parkinson's and ALS reveals distinct patterns of cortical hypometabolism versus subcortical hypermetabolism with disease-specific spatial signatures.",
+        "journal": "Scientific reports",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43152492/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43150289",
+        "title": "Targeting lipid homeostasis for preventive intervention in brain aging and Alzheimer's disease.",
+        "journal": "BMC medicine",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43150289/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43150144",
+        "title": "Lithium deficiency in Alzheimer's disease: from cerebral bioenergetic failure to therapeutic intervention.",
+        "journal": "BMC medicine",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43150144/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43149880",
+        "title": "MicroRNAs as non-invasive biomarkers in Alzheimer's disease: advances toward precision diagnostics.",
+        "journal": "Neurological sciences : official journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43149880/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43149827",
+        "title": "Proteomic Features of Resting and Activated Platelets in Alzheimer's Disease.",
+        "journal": "Molecular neurobiology",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43149827/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43148117",
         "title": "Alzheimer Disease Neuroimaging Signature in Older Adults With Epilepsy: Associations With Epilepsy Chronicity, Biomarkers, and Cognition.",
@@ -134,66 +194,6 @@
         "year": "2026",
         "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43147429/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43145472",
-        "title": "Cognitive impairment, medial temporal lobe changes, and fluid biomarkers of Alzheimer's disease and neurodegeneration following herpes simplex virus type 1 encephalitis.",
-        "journal": "Alzheimer's research &amp; therapy",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43145472/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43145318",
-        "title": "Sex-specific dynamics of gait and hippocampal structure in prodromal Alzheimer's disease.",
-        "journal": "BMC medical imaging",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43145318/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43139807",
-        "title": "The interplay of PICALM with APOE ε4 on Alzheimer's disease: clues from two longitudinal cohorts and proteomic studies.",
-        "journal": "Translational psychiatry",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43139807/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43138305",
-        "title": "Extracellular ATP/P2X7R signaling drives early neuroinflammation and neuronal hyperexcitability in an Alzheimer's disease mouse model.",
-        "journal": "Science advances",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43138305/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137861",
-        "title": "STAT1-Mediated Transcription of Neuronatin Aggravates Cognitive Dysfunction in Alzheimer's Disease by Triggering Neuronal Damage and Calcium Overload.",
-        "journal": "Applied biochemistry and biotechnology",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137861/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137711",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137711/",
         "zh": "",
         "evidence": "OTHER"
       }
@@ -282,87 +282,117 @@
     ],
     "prev": [
       {
-        "pmid": "43147429",
-        "title": "Interpretable Multimodel Learning on EEG Microstates Reveals APOE ε4-Associated Brain Network Reorganization in Cognitively Normal Adults.",
-        "journal": "Brain topography",
+        "pmid": "43153381",
+        "title": "Acute kidney injury risk increases before and remains elevated after dementia diagnosis: a nationwide cohort study.",
+        "journal": "Age and ageing",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43147429/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43153381/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43145911",
-        "title": "Alzheimer's Disease, Vascular Dementia, and Cognitive Impairment Disorder in Patients with Diabetes Mellitus: 4 D - A Systematic Review and Meta-Analysis.",
-        "journal": "Current Alzheimer research",
+        "pmid": "43153003",
+        "title": "Hearing Loss as a Potentially Modifiable Marker of Dementia Risk: Neurological Evidence, Uncertainty, and Clinical Interpretation.",
+        "journal": "Neuro-degenerative diseases",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43145911/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43153003/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43144964",
-        "title": "Australian dementia network trial-ready cohort: procedures and cohort characterisation.",
-        "journal": "Internal medicine journal",
+        "pmid": "43153001",
+        "title": "Predictors of Incident Dementia in a Cohort of Elders with Essential Tremor: A Prospective, Longitudinal Study.",
+        "journal": "Neuro-degenerative diseases",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43144964/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43153001/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43142973",
-        "title": "Park access, population density, and dementia risk among older adults: the JAGES longitudinal cohort study.",
-        "journal": "Archives of gerontology and geriatrics",
+        "pmid": "43151335",
+        "title": "Ambient heat and daily wearable activity in multiple sclerosis: A matched test of Uhthoff-related functional change.",
+        "journal": "Multiple sclerosis journal - experimenta",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43142973/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43151335/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43142415",
-        "title": "Metabolic signature of Mediterranean diet adherence and risk of dementia: a prospective analysis in the UK Biobank cohort.",
-        "journal": "European journal of nutrition",
+        "pmid": "43151214",
+        "title": "Influence of bilingual experience on brain structure and connectivity in older adults.",
+        "journal": "Alzheimer's &amp; dementia (Amsterdam, N",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43142415/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43151214/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43142409",
-        "title": "Connectivity-constrained progression of tau pathology in humans: A structured evidence synthesis of neuroimaging studies.",
-        "journal": "European journal of nuclear medicine and",
+        "pmid": "43151161",
+        "title": "Effects of amlodipine on blood pressure variability in subjects with white matter hyperintensity.",
+        "journal": "Frontiers in stroke",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43142409/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43151161/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43140930",
-        "title": "Optimizing the Gut Microbiome for Neurological Health: Translational Insights and Therapeutic Strategies in Aging.",
-        "journal": "Global advances in integrative medicine ",
+        "pmid": "43150289",
+        "title": "Targeting lipid homeostasis for preventive intervention in brain aging and Alzheimer's disease.",
+        "journal": "BMC medicine",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43140930/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43150289/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43140862",
-        "title": "Thiazide diuretics as a potential drug class for dementia repurposing trials. Evidence from clinical, research and genetic data.",
-        "journal": "Cerebral circulation - cognition and beh",
+        "pmid": "43149471",
+        "title": "Alzheimer's disease drug repurposing using decentralised electronic health records: a one-shot lossless algorithm for federated target trial emulation (LATTE) and a multisite observational study.",
+        "journal": "The Lancet. Digital health",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43140862/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43149471/",
         "zh": "",
         "evidence": "OTHER"
       }
     ],
     "intro": [
+      {
+        "pmid": "43150902",
+        "title": "Uncovering onset-associated early plasma proteomic changes in Alzheimer's disease through onset-anchored changepoint mixed-effects model.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43150902/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43149880",
+        "title": "MicroRNAs as non-invasive biomarkers in Alzheimer's disease: advances toward precision diagnostics.",
+        "journal": "Neurological sciences : official journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43149880/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43147343",
+        "title": "Cell-Type-and Isoform-Specific Roles of Fatty Acid-Binding Proteins in Alzheimer's Disease: An Evidence-to-Action Framework.",
+        "journal": "Cellular and molecular neurobiology",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43147343/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43137554",
         "title": "Abstract Supplement: Basic Science and Pathogenesis.",
@@ -410,36 +440,6 @@
         "year": "2026",
         "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43137449/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137447",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137447/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137442",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137442/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137440",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137440/",
         "zh": "",
         "evidence": "OTHER"
       }
