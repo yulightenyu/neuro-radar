@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T06:04:21.636671Z",
+  "updated": "2026-12-08T01:13:07.491696Z",
   "feeds": [
     {
       "id": "drug",
@@ -118,6 +118,66 @@
     ],
     "mech": [
       {
+        "pmid": "43148117",
+        "title": "Alzheimer Disease Neuroimaging Signature in Older Adults With Epilepsy: Associations With Epilepsy Chronicity, Biomarkers, and Cognition.",
+        "journal": "Neurology",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43148117/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43147429",
+        "title": "Interpretable Multimodel Learning on EEG Microstates Reveals APOE ε4-Associated Brain Network Reorganization in Cognitively Normal Adults.",
+        "journal": "Brain topography",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43147429/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43145472",
+        "title": "Cognitive impairment, medial temporal lobe changes, and fluid biomarkers of Alzheimer's disease and neurodegeneration following herpes simplex virus type 1 encephalitis.",
+        "journal": "Alzheimer's research &amp; therapy",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43145472/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43145318",
+        "title": "Sex-specific dynamics of gait and hippocampal structure in prodromal Alzheimer's disease.",
+        "journal": "BMC medical imaging",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43145318/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43139807",
+        "title": "The interplay of PICALM with APOE ε4 on Alzheimer's disease: clues from two longitudinal cohorts and proteomic studies.",
+        "journal": "Translational psychiatry",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43139807/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43138305",
+        "title": "Extracellular ATP/P2X7R signaling drives early neuroinflammation and neuronal hyperexcitability in an Alzheimer's disease mouse model.",
+        "journal": "Science advances",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43138305/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
         "pmid": "43137861",
         "title": "STAT1-Mediated Transcription of Neuronatin Aggravates Cognitive Dysfunction in Alzheimer's Disease by Triggering Neuronal Damage and Calcium Overload.",
         "journal": "Applied biochemistry and biotechnology",
@@ -128,77 +188,27 @@
         "evidence": "OTHER"
       },
       {
-        "pmid": "43137598",
+        "pmid": "43137711",
         "title": "Abstract Supplement: Basic Science and Pathogenesis.",
         "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137598/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137589",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137589/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137572",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137572/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137569",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137569/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137562",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137562/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137561",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137561/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137545",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137545/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43137711/",
         "zh": "",
         "evidence": "OTHER"
       }
     ],
     "dx": [
+      {
+        "pmid": "43145472",
+        "title": "Cognitive impairment, medial temporal lobe changes, and fluid biomarkers of Alzheimer's disease and neurodegeneration following herpes simplex virus type 1 encephalitis.",
+        "journal": "Alzheimer's research &amp; therapy",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43145472/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43144964",
         "title": "Australian dementia network trial-ready cohort: procedures and cohort characterisation.",
@@ -268,19 +278,29 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43137279/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137234",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137234/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "prev": [
+      {
+        "pmid": "43147429",
+        "title": "Interpretable Multimodel Learning on EEG Microstates Reveals APOE ε4-Associated Brain Network Reorganization in Cognitively Normal Adults.",
+        "journal": "Brain topography",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43147429/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43145911",
+        "title": "Alzheimer's Disease, Vascular Dementia, and Cognitive Impairment Disorder in Patients with Diabetes Mellitus: 4 D - A Systematic Review and Meta-Analysis.",
+        "journal": "Current Alzheimer research",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43145911/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43144964",
         "title": "Australian dementia network trial-ready cohort: procedures and cohort characterisation.",
@@ -340,29 +360,29 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43140862/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137587",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137587/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137498",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137498/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "intro": [
+      {
+        "pmid": "43137554",
+        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43137554/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43137497",
+        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43137497/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43137482",
         "title": "Abstract Supplement: Basic Science and Pathogenesis.",
@@ -370,6 +390,26 @@
         "year": "2026",
         "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43137482/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43137471",
+        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43137471/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43137449",
+        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43137449/",
         "zh": "",
         "evidence": "OTHER"
       },
@@ -384,62 +424,22 @@
         "evidence": "OTHER"
       },
       {
+        "pmid": "43137442",
+        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43137442/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
         "pmid": "43137440",
         "title": "Abstract Supplement: Basic Science and Pathogenesis.",
         "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43137440/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137366",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137366/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137188",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137188/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137157",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137157/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137101",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137101/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137021",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137021/",
         "zh": "",
         "evidence": "OTHER"
       }
