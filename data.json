@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T23:04:16.669329Z",
+  "updated": "2026-12-09T09:31:15.647126Z",
   "feeds": [
     {
       "id": "drug",
@@ -138,6 +138,16 @@
         "evidence": "OTHER"
       },
       {
+        "pmid": "43150395",
+        "title": "CSF proteomics and machine learning reveal distinct stages across the Alzheimer's disease continuum.",
+        "journal": "Molecular neurodegeneration",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43150395/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
         "pmid": "43150289",
         "title": "Targeting lipid homeostasis for preventive intervention in brain aging and Alzheimer's disease.",
         "journal": "BMC medicine",
@@ -184,16 +194,6 @@
         "year": "2026",
         "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43148117/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43147429",
-        "title": "Interpretable Multimodel Learning on EEG Microstates Reveals APOE ε4-Associated Brain Network Reorganization in Cognitively Normal Adults.",
-        "journal": "Brain topography",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43147429/",
         "zh": "",
         "evidence": "OTHER"
       }
@@ -282,6 +282,16 @@
     ],
     "prev": [
       {
+        "pmid": "43154051",
+        "title": "The association between remnant cholesterol levels and cognitive impairment and dementia: evidence from epidemiological studies.",
+        "journal": "Atherosclerosis",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43154051/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
         "pmid": "43153381",
         "title": "Acute kidney injury risk increases before and remains elevated after dementia diagnosis: a nationwide cohort study.",
         "journal": "Age and ageing",
@@ -348,16 +358,6 @@
         "year": "2026",
         "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43150289/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43149471",
-        "title": "Alzheimer's disease drug repurposing using decentralised electronic health records: a one-shot lossless algorithm for federated target trial emulation (LATTE) and a multisite observational study.",
-        "journal": "The Lancet. Digital health",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43149471/",
         "zh": "",
         "evidence": "OTHER"
       }
