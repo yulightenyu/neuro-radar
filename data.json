@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T09:31:15.647126Z",
+  "updated": "2026-12-10T02:21:31.591024Z",
   "feeds": [
     {
       "id": "drug",
@@ -118,6 +118,76 @@
     ],
     "mech": [
       {
+        "pmid": "43158987",
+        "title": "MicroRNA-Apolipoprotein E Crosstalk in Sporadic Alzheimer's Disease: Mechanisms, Biomarkers, and Sex-Specific Vulnerability.",
+        "journal": "Molecular neurobiology",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43158987/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43158962",
+        "title": "Divergent associations of plasma insulin-related markers with CSF amyloid and tau biomarkers and cognition across the Alzheimer's disease spectrum.",
+        "journal": "Metabolic brain disease",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43158962/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43158950",
+        "title": "Neurovascular dysfunction and blood-brain barrier breakdown in Alzheimer's disease: mechanisms, clinical evidence, and therapeutic perspectives.",
+        "journal": "Metabolic brain disease",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43158950/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43157087",
+        "title": "Coupled glymphatic-meningeal lymphatic dysfunction in Alzheimer's disease: mechanisms, gaps and therapeutic opportunities.",
+        "journal": "Frontiers in immunology",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43157087/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43156922",
+        "title": "EGR4 Suppresses Microglia Inflammation and Consecutively Attenuates Neuronal Apoptosis Through TRIM59-STAT1 Axis, Culminating in Amelioration of Alzheimer's Disease.",
+        "journal": "Glia",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43156922/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43156060",
+        "title": "Bayesian Mediation Analysis With Factor-Augmented Structural Equation Models for Informative Interval-Censored Data.",
+        "journal": "Statistics in medicine",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43156060/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43155822",
+        "title": "Targeted degradation of RAGE restores microglial homeostasis and rescues cognitive deficits in 3xTg-AD mice.",
+        "journal": "Alzheimer's research &amp; therapy",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43155822/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
         "pmid": "43153068",
         "title": "Histone Post-Translational Modifications at the Metabolism-Chromatin Interface: Reprogramming of Neuroinflammation in Alzheimer's Disease.",
         "journal": "Cellular and molecular neurobiology",
@@ -126,79 +196,29 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43153068/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43152492",
-        "title": "Meta-analysis of glucose metabolism across Alzheimer's, Parkinson's and ALS reveals distinct patterns of cortical hypometabolism versus subcortical hypermetabolism with disease-specific spatial signatures.",
-        "journal": "Scientific reports",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43152492/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43150395",
-        "title": "CSF proteomics and machine learning reveal distinct stages across the Alzheimer's disease continuum.",
-        "journal": "Molecular neurodegeneration",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43150395/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43150289",
-        "title": "Targeting lipid homeostasis for preventive intervention in brain aging and Alzheimer's disease.",
-        "journal": "BMC medicine",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43150289/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43150144",
-        "title": "Lithium deficiency in Alzheimer's disease: from cerebral bioenergetic failure to therapeutic intervention.",
-        "journal": "BMC medicine",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43150144/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43149880",
-        "title": "MicroRNAs as non-invasive biomarkers in Alzheimer's disease: advances toward precision diagnostics.",
-        "journal": "Neurological sciences : official journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43149880/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43149827",
-        "title": "Proteomic Features of Resting and Activated Platelets in Alzheimer's Disease.",
-        "journal": "Molecular neurobiology",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43149827/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43148117",
-        "title": "Alzheimer Disease Neuroimaging Signature in Older Adults With Epilepsy: Associations With Epilepsy Chronicity, Biomarkers, and Cognition.",
-        "journal": "Neurology",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43148117/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "dx": [
+      {
+        "pmid": "43159560",
+        "title": "Diagnostic Accuracy of Combined Plasma p-tau217 and Aß42/40 for Alzheimer's Disease Pathology: A Systematic Review and Meta-Analysis.",
+        "journal": "Dementia and geriatric cognitive disorde",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43159560/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43158951",
+        "title": "Longitudinal Changes in Dried Plasma Spot Biomarkers and SCAT5 Outcomes Across a Competitive Season in Elite Ice Hockey Players.",
+        "journal": "Sports medicine - open",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43158951/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43145472",
         "title": "Cognitive impairment, medial temporal lobe changes, and fluid biomarkers of Alzheimer's disease and neurodegeneration following herpes simplex virus type 1 encephalitis.",
@@ -258,29 +278,19 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43138461/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137368",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137368/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137279",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137279/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "prev": [
+      {
+        "pmid": "43156275",
+        "title": "A Functional Resting-State Network Atlas Based on 420 Older Adults With Hypertension.",
+        "journal": "Human brain mapping",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43156275/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43154051",
         "title": "The association between remnant cholesterol levels and cognitive impairment and dementia: evidence from epidemiological studies.",
@@ -350,16 +360,6 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43151161/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43150289",
-        "title": "Targeting lipid homeostasis for preventive intervention in brain aging and Alzheimer's disease.",
-        "journal": "BMC medicine",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43150289/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "intro": [
@@ -404,16 +404,6 @@
         "evidence": "OTHER"
       },
       {
-        "pmid": "43137497",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137497/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
         "pmid": "43137482",
         "title": "Abstract Supplement: Basic Science and Pathogenesis.",
         "journal": "Alzheimer's &amp; dementia : the journal",
@@ -440,6 +430,16 @@
         "year": "2026",
         "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43137449/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43137447",
+        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43137447/",
         "zh": "",
         "evidence": "OTHER"
       }
