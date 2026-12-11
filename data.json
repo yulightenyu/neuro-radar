@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T02:21:31.591024Z",
+  "updated": "2026-12-11T05:14:27.301846Z",
   "feeds": [
     {
       "id": "drug",
@@ -118,6 +118,56 @@
     ],
     "mech": [
       {
+        "pmid": "43161930",
+        "title": "Molecular and neuropathological signatures of neuronal dysfunction in Alzheimer's disease.",
+        "journal": "Translational neurodegeneration",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43161930/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43161914",
+        "title": "Alzheimer's disease biomarkers, DESH-like imaging phenotype, and tap test outcomes in idiopathic normal pressure hydrocephalus: a retrospective observational study.",
+        "journal": "Fluids and barriers of the CNS",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43161914/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43161910",
+        "title": "Human cellular models of the brain to study lipid homeostasis in Alzheimer's disease and related dementias.",
+        "journal": "Molecular neurodegeneration",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43161910/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43161856",
+        "title": "Astrocytes and cognitive resilience in Alzheimer's disease.",
+        "journal": "Journal of neuroinflammation",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43161856/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43161427",
+        "title": "Reframing Alzheimer's Disease Pathogenesis from the Amyloid Cascade Hypothesis to Mitochondrial PINK1 Centric Perspective.",
+        "journal": "Cellular and molecular neurobiology",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43161427/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
         "pmid": "43158987",
         "title": "MicroRNA-Apolipoprotein E Crosstalk in Sporadic Alzheimer's Disease: Mechanisms, Biomarkers, and Sex-Specific Vulnerability.",
         "journal": "Molecular neurobiology",
@@ -146,59 +196,29 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43158950/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43157087",
-        "title": "Coupled glymphatic-meningeal lymphatic dysfunction in Alzheimer's disease: mechanisms, gaps and therapeutic opportunities.",
-        "journal": "Frontiers in immunology",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43157087/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43156922",
-        "title": "EGR4 Suppresses Microglia Inflammation and Consecutively Attenuates Neuronal Apoptosis Through TRIM59-STAT1 Axis, Culminating in Amelioration of Alzheimer's Disease.",
-        "journal": "Glia",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43156922/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43156060",
-        "title": "Bayesian Mediation Analysis With Factor-Augmented Structural Equation Models for Informative Interval-Censored Data.",
-        "journal": "Statistics in medicine",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43156060/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43155822",
-        "title": "Targeted degradation of RAGE restores microglial homeostasis and rescues cognitive deficits in 3xTg-AD mice.",
-        "journal": "Alzheimer's research &amp; therapy",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43155822/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43153068",
-        "title": "Histone Post-Translational Modifications at the Metabolism-Chromatin Interface: Reprogramming of Neuroinflammation in Alzheimer's Disease.",
-        "journal": "Cellular and molecular neurobiology",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43153068/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "dx": [
+      {
+        "pmid": "43166788",
+        "title": "Safflower yellow alleviates LPS-induced inflammatory response and improves cognitive impairment: Roles of Cx43-dependent pathways and TLR4/NF-κB signaling.",
+        "journal": "Experimental neurology",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43166788/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43161038",
+        "title": "MRI-derived Reduced Cortical Thickness Improves Detection of Early Tau Deposition Beyond Plasma Biomarkers of Alzheimer's Disease.",
+        "journal": "AJNR. American journal of neuroradiology",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43161038/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43159560",
         "title": "Diagnostic Accuracy of Combined Plasma p-tau217 and Aß42/40 for Alzheimer's Disease Pathology: A Systematic Review and Meta-Analysis.",
@@ -258,29 +278,39 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43141595/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43140876",
-        "title": "Diagnostic Performance of a Plasma Biomarker Panel for Alzheimer's Disease and Other Dementias in a Large Chinese Cohort.",
-        "journal": "MedComm",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43140876/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43138461",
-        "title": "Carbon Nanodots Modulate Copper, Oxidative Stress, and Amyloid for Alzheimer's Therapy.",
-        "journal": "ACS nano",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43138461/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "prev": [
+      {
+        "pmid": "43166073",
+        "title": "Activities of daily living performance and brain amyloid-β burden in mild cognitive impairment and Alzheimer's disease dementia.",
+        "journal": "Neurobiology of aging",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43166073/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43165836",
+        "title": "Age-Dependent Penetrance of Creutzfeldt-Jakob Disease in PRNP E200K Carriers.",
+        "journal": "Neurology",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43165836/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43164088",
+        "title": "Dihydropyridine Calcium Channel Blockers for the Prevention of Dementia in Patients With Hypertension.",
+        "journal": "Hypertension (Dallas, Tex. : 1979)",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43164088/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43156275",
         "title": "A Functional Resting-State Network Atlas Based on 420 Older Adults With Hypertension.",
@@ -330,39 +360,19 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43153001/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43151335",
-        "title": "Ambient heat and daily wearable activity in multiple sclerosis: A matched test of Uhthoff-related functional change.",
-        "journal": "Multiple sclerosis journal - experimenta",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43151335/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43151214",
-        "title": "Influence of bilingual experience on brain structure and connectivity in older adults.",
-        "journal": "Alzheimer's &amp; dementia (Amsterdam, N",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43151214/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43151161",
-        "title": "Effects of amlodipine on blood pressure variability in subjects with white matter hyperintensity.",
-        "journal": "Frontiers in stroke",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43151161/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "intro": [
+      {
+        "pmid": "43161910",
+        "title": "Human cellular models of the brain to study lipid homeostasis in Alzheimer's disease and related dementias.",
+        "journal": "Molecular neurodegeneration",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43161910/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43150902",
         "title": "Uncovering onset-associated early plasma proteomic changes in Alzheimer's disease through onset-anchored changepoint mixed-effects model.",
@@ -420,16 +430,6 @@
         "year": "2026",
         "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43137471/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137449",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137449/",
         "zh": "",
         "evidence": "OTHER"
       },
