@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T05:14:27.301846Z",
+  "updated": "2026-12-12T05:02:49.074611Z",
   "feeds": [
     {
       "id": "drug",
@@ -35,6 +35,16 @@
   ],
   "items": {
     "drug": [
+      {
+        "pmid": "43169424",
+        "title": "Alzheimer's disease: recent advances in pathophysiology, biomarkers, diagnosis, and therapeutics-challenges for clinical translation.",
+        "journal": "Frontiers in aging neuroscience",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43169424/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43150900",
         "title": "Donanemab exposure-response including TRAILBLAZER-ALZ 6 and long-term off-treatment data from TRAILBLAZER-ALZ 2.",
@@ -102,16 +112,6 @@
         "year": "2026",
         "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43136638/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43136548",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43136548/",
         "zh": "",
         "evidence": "OTHER"
       }
@@ -200,6 +200,16 @@
     ],
     "dx": [
       {
+        "pmid": "43169424",
+        "title": "Alzheimer's disease: recent advances in pathophysiology, biomarkers, diagnosis, and therapeutics-challenges for clinical translation.",
+        "journal": "Frontiers in aging neuroscience",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43169424/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
         "pmid": "43166788",
         "title": "Safflower yellow alleviates LPS-induced inflammatory response and improves cognitive impairment: Roles of Cx43-dependent pathways and TLR4/NF-κB signaling.",
         "journal": "Experimental neurology",
@@ -268,19 +278,79 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43142461/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43141595",
-        "title": "Protocol for the Alzheimer's disease diagnosis and plasma p-tau217 (ADAPT) randomized controlled trial.",
-        "journal": "Alzheimer's &amp; dementia (Amsterdam, N",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43141595/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "prev": [
+      {
+        "pmid": "43172789",
+        "title": "Driving safety in dementia: An updated systematic review of crash risk and driving impairment.",
+        "journal": "Journal of safety research",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43172789/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43172077",
+        "title": "Circulating metabolites, dementia risk, and modifiable risk factors: a prospective cohort and Mendelian randomisation study.",
+        "journal": "EBioMedicine",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43172077/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43171853",
+        "title": "Life-course socioeconomic disadvantage and incident dementia in China: a prospective CHARLS cohort study.",
+        "journal": "Maturitas",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43171853/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43169424",
+        "title": "Alzheimer's disease: recent advances in pathophysiology, biomarkers, diagnosis, and therapeutics-challenges for clinical translation.",
+        "journal": "Frontiers in aging neuroscience",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43169424/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43168823",
+        "title": "Differential associations of memory and functional concerns with motivational beliefs in subjective cognitive decline: a cross-sectional study among community-dwelling older adults in Shanghai, China.",
+        "journal": "Frontiers in public health",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43168823/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43168488",
+        "title": "Genetic predisposition to self-reported neurocognitive impairment in people with HIV: A longitudinal study, 2013-2024.",
+        "journal": "HIV medicine",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43168488/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43167651",
+        "title": "Alcohol use and its association with dementia among older persons in northern and southwestern Uganda: a case-control study.",
+        "journal": "BMC geriatrics",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43167651/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43166073",
         "title": "Activities of daily living performance and brain amyloid-β burden in mild cognitive impairment and Alzheimer's disease dementia.",
@@ -288,76 +358,6 @@
         "year": "2026",
         "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43166073/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43165836",
-        "title": "Age-Dependent Penetrance of Creutzfeldt-Jakob Disease in PRNP E200K Carriers.",
-        "journal": "Neurology",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43165836/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43164088",
-        "title": "Dihydropyridine Calcium Channel Blockers for the Prevention of Dementia in Patients With Hypertension.",
-        "journal": "Hypertension (Dallas, Tex. : 1979)",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43164088/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43156275",
-        "title": "A Functional Resting-State Network Atlas Based on 420 Older Adults With Hypertension.",
-        "journal": "Human brain mapping",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43156275/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43154051",
-        "title": "The association between remnant cholesterol levels and cognitive impairment and dementia: evidence from epidemiological studies.",
-        "journal": "Atherosclerosis",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43154051/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43153381",
-        "title": "Acute kidney injury risk increases before and remains elevated after dementia diagnosis: a nationwide cohort study.",
-        "journal": "Age and ageing",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43153381/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43153003",
-        "title": "Hearing Loss as a Potentially Modifiable Marker of Dementia Risk: Neurological Evidence, Uncertainty, and Clinical Interpretation.",
-        "journal": "Neuro-degenerative diseases",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43153003/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43153001",
-        "title": "Predictors of Incident Dementia in a Cohort of Elders with Essential Tremor: A Prospective, Longitudinal Study.",
-        "journal": "Neuro-degenerative diseases",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43153001/",
         "zh": "",
         "evidence": "OTHER"
       }
