@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T05:02:49.074611Z",
+  "updated": "2026-12-13T03:53:43.272948Z",
   "feeds": [
     {
       "id": "drug",
@@ -200,6 +200,26 @@
     ],
     "dx": [
       {
+        "pmid": "43176178",
+        "title": "Fluid Biomarkers in Neurodegenerative Diseases: State of the Art and Comparison of Analytical Methodologies, with Emphasis on Alzheimer's Disease.",
+        "journal": "International journal of molecular scien",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43176178/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43174976",
+        "title": "Dietary Flavonoid Isoquercitrin Attenuates Cognitive Deficits in 3×Tg-AD Mice: Associations with Neuroinflammation and Synaptic Protein Expression.",
+        "journal": "Nutrients",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43174976/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
         "pmid": "43169424",
         "title": "Alzheimer's disease: recent advances in pathophysiology, biomarkers, diagnosis, and therapeutics-challenges for clinical translation.",
         "journal": "Frontiers in aging neuroscience",
@@ -258,29 +278,29 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43145472/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43144964",
-        "title": "Australian dementia network trial-ready cohort: procedures and cohort characterisation.",
-        "journal": "Internal medicine journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43144964/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43142461",
-        "title": "Longitudinal changes in tau burden and brain function during lecanemab treatment in Alzheimer's disease: a multimodal PET and rs-fMRI study.",
-        "journal": "Journal of neurology",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43142461/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "prev": [
+      {
+        "pmid": "43175432",
+        "title": "Cognitive Performance and Cancer-Related Cognitive Impairment in People with Colorectal Cancer: A Systematic Review Highlighting Methodological Heterogeneity and Quality Gaps in Current Evidence.",
+        "journal": "Journal of clinical medicine",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43175432/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43174894",
+        "title": "Prospective Association Between Diet Quality Indicators Derived from the Diet Quality Questionnaire and Subjective Cognitive Function in Older Chinese Adults: An Exploratory Cohort Study.",
+        "journal": "Nutrients",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43174894/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43172789",
         "title": "Driving safety in dementia: An updated systematic review of crash risk and driving impairment.",
@@ -338,26 +358,6 @@
         "year": "2026",
         "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43168488/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43167651",
-        "title": "Alcohol use and its association with dementia among older persons in northern and southwestern Uganda: a case-control study.",
-        "journal": "BMC geriatrics",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43167651/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43166073",
-        "title": "Activities of daily living performance and brain amyloid-β burden in mild cognitive impairment and Alzheimer's disease dementia.",
-        "journal": "Neurobiology of aging",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43166073/",
         "zh": "",
         "evidence": "OTHER"
       }
