@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T03:53:43.272948Z",
+  "updated": "2026-12-14T03:11:32.733484Z",
   "feeds": [
     {
       "id": "drug",
@@ -35,6 +35,16 @@
   ],
   "items": {
     "drug": [
+      {
+        "pmid": "43180552",
+        "title": "Novel Small Molecules Targeted at Brain Phospholipid Dysregulation for Prevention and Slowing of Alzheimer's Disease Progression.",
+        "journal": "Research square",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43180552/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43169424",
         "title": "Alzheimer's disease: recent advances in pathophysiology, biomarkers, diagnosis, and therapeutics-challenges for clinical translation.",
@@ -104,19 +114,39 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43136659/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43136638",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43136638/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "mech": [
+      {
+        "pmid": "43171648",
+        "title": "Triptolide improves cognitive function and ameliorates neurological damage in male APP/PS1 mouse model of Alzheimer's disease.",
+        "journal": "Anais da Academia Brasileira de Ciencias",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43171648/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43171516",
+        "title": "Peripheral viral infections ameliorate amyloid-beta pathology in an Alzheimer's disease mouse model.",
+        "journal": "Proceedings of the National Academy of S",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43171516/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43170996",
+        "title": "sTREM2 and GFAP mediated the association of cerebrospinal fluid GLP-1R with tau pathology in alzheimer's disease.",
+        "journal": "Aging clinical and experimental research",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43170996/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43161930",
         "title": "Molecular and neuropathological signatures of neuronal dysfunction in Alzheimer's disease.",
@@ -166,39 +196,39 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43161427/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43158987",
-        "title": "MicroRNA-Apolipoprotein E Crosstalk in Sporadic Alzheimer's Disease: Mechanisms, Biomarkers, and Sex-Specific Vulnerability.",
-        "journal": "Molecular neurobiology",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43158987/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43158962",
-        "title": "Divergent associations of plasma insulin-related markers with CSF amyloid and tau biomarkers and cognition across the Alzheimer's disease spectrum.",
-        "journal": "Metabolic brain disease",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43158962/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43158950",
-        "title": "Neurovascular dysfunction and blood-brain barrier breakdown in Alzheimer's disease: mechanisms, clinical evidence, and therapeutic perspectives.",
-        "journal": "Metabolic brain disease",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43158950/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "dx": [
+      {
+        "pmid": "43180513",
+        "title": "Below-Detection-Limit Reporting and the Association of Plasma %p-tau217 With Kidney Function: A PET-Anchored ADNI4 Analysis.",
+        "journal": "Research square",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43180513/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43179901",
+        "title": "Surface-enhanced Raman scattering for neurological biomarker detection: Advances in diagnostic platforms and clinical translation.",
+        "journal": "Journal of photochemistry and photobiolo",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43179901/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43179237",
+        "title": "Sex differences in verbal memory relative to MRI-based dementia prediction: Evidence from research and memory clinic cohorts.",
+        "journal": "Neuro-degenerative diseases",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43179237/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43176178",
         "title": "Fluid Biomarkers in Neurodegenerative Diseases: State of the Art and Comparison of Analytical Methodologies, with Emphasis on Alzheimer's Disease.",
@@ -248,39 +278,19 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43161038/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43159560",
-        "title": "Diagnostic Accuracy of Combined Plasma p-tau217 and Aß42/40 for Alzheimer's Disease Pathology: A Systematic Review and Meta-Analysis.",
-        "journal": "Dementia and geriatric cognitive disorde",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43159560/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43158951",
-        "title": "Longitudinal Changes in Dried Plasma Spot Biomarkers and SCAT5 Outcomes Across a Competitive Season in Elite Ice Hockey Players.",
-        "journal": "Sports medicine - open",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43158951/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43145472",
-        "title": "Cognitive impairment, medial temporal lobe changes, and fluid biomarkers of Alzheimer's disease and neurodegeneration following herpes simplex virus type 1 encephalitis.",
-        "journal": "Alzheimer's research &amp; therapy",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43145472/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "prev": [
+      {
+        "pmid": "43178121",
+        "title": "Lifestyle-related brain health factors in older adults: a longitudinal multimodal intervention study.",
+        "journal": "Frontiers in aging neuroscience",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43178121/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43175432",
         "title": "Cognitive Performance and Cancer-Related Cognitive Impairment in People with Colorectal Cancer: A Systematic Review Highlighting Methodological Heterogeneity and Quality Gaps in Current Evidence.",
@@ -348,16 +358,6 @@
         "year": "2026",
         "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43168823/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43168488",
-        "title": "Genetic predisposition to self-reported neurocognitive impairment in people with HIV: A longitudinal study, 2013-2024.",
-        "journal": "HIV medicine",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43168488/",
         "zh": "",
         "evidence": "OTHER"
       }
