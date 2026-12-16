@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T05:33:11.547736Z",
+  "updated": "2026-12-16T20:46:08.047497Z",
   "feeds": [
     {
       "id": "drug",
@@ -35,6 +35,36 @@
   ],
   "items": {
     "drug": [
+      {
+        "pmid": "43196258",
+        "title": "Sex, race, and ethnicity differences in the results and safety of FDA-approved anti-amyloid beta immunotherapies for Alzheimer's disease: A systematic review.",
+        "journal": "Journal of Alzheimer's disease : JAD",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43196258/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43195436",
+        "title": "Donanemab and tau burden in early Alzheimer's disease: clinical evidence and prospects for combination immunotherapy.",
+        "journal": "Frontiers in aging neuroscience",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43195436/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43194388",
+        "title": "Sex differences in the clinical efficacy of anti-amyloid monoclonal antibodies: A meta-analysis of phase III trials in Alzheimer's disease.",
+        "journal": "Journal of Alzheimer's disease : JAD",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43194388/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43191671",
         "title": "The m6A/IGF2BP2/HMGA1 Axis Promotes Proliferation and Metabolic Adaptation to Enhance Recombinant Protein Production in Chinese Hamster Ovary Cells.",
@@ -84,39 +114,29 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43185249/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43185114",
-        "title": "Abstract Supplement: Biomarkers.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43185114/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43185099",
-        "title": "Abstract Supplement: Biomarkers.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43185099/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43185095",
-        "title": "Abstract Supplement: Biomarkers.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43185095/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "mech": [
+      {
+        "pmid": "43176814",
+        "title": "Coordinated Modulation of OATP1A2 and P-Glycoprotein Attenuates Intracellular Aβ1-42 Accumulation and Associated Cellular Injury In Vitro.",
+        "journal": "Molecules (Basel, Switzerland)",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43176814/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43176739",
+        "title": "Medicinal Bioactives as Neuroprotective Modulators in Alzheimer's Disease: Mechanistic Insights and Therapeutic Opportunities.",
+        "journal": "Molecules (Basel, Switzerland)",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43176739/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43176399",
         "title": "Cross-Disease Single-Nucleus and Spatial Transcriptomics Identify Partially Shared ISR-Associated Lipid-Remodeling Microglial Features in Alzheimer's and Parkinson's Diseases.",
@@ -134,6 +154,16 @@
         "year": "2026",
         "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43176178/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43176094",
+        "title": "Endogenous Cardiac Steroids and Na+, K+-ATPase Signaling in Alzheimer's Disease: A Potential Link Between Amyloid and Tau Pathology and Neuronal Dysfunction.",
+        "journal": "International journal of molecular scien",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43176094/",
         "zh": "",
         "evidence": "OTHER"
       },
@@ -166,39 +196,29 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43174976/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43174940",
-        "title": "Vitamin D Supplementation and Cognitive Decline in Alzheimer's Disease: A Critical Review of the Evidence and the Role of Baseline Vitamin D Status.",
-        "journal": "Nutrients",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43174940/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43174890",
-        "title": "The Dietary Protein-Alzheimer's Axis and Brain Health: Is Ammonia the Missing Link?",
-        "journal": "Nutrients",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43174890/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43171648",
-        "title": "Triptolide improves cognitive function and ameliorates neurological damage in male APP/PS1 mouse model of Alzheimer's disease.",
-        "journal": "Anais da Academia Brasileira de Ciencias",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43171648/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "dx": [
+      {
+        "pmid": "43194150",
+        "title": "Test-retest reliability of plasma biomarkers and digital cognitive metrics at clinically meaningful timescales.",
+        "journal": "Alzheimer's research &amp; therapy",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43194150/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43193521",
+        "title": "From feasibility to neuroanatomic validity of remote cognitive smartphone assessments in early Alzheimer's disease.",
+        "journal": "NPJ digital medicine",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43193521/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43191918",
         "title": "Spatiotemporal Trajectories of Plasma Biomarkers and Diffusion MRI Metrics in Parkinson Disease.",
@@ -258,29 +278,79 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43185797/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43185758",
-        "title": "Abstract Supplement: Biomarkers.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43185758/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43185757",
-        "title": "Abstract Supplement: Biomarkers.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43185757/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "prev": [
+      {
+        "pmid": "43196271",
+        "title": "Carotid endothelial dysfunction in early Alzheimer's disease: Evidence and implications.",
+        "journal": "Journal of Alzheimer's disease : JAD",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43196271/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43196246",
+        "title": "SARS-CoV-2 infection and the risk of incident dementia: Epidemiological evidence and underlying mechanistic pathways.",
+        "journal": "Journal of Alzheimer's disease : JAD",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43196246/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43195817",
+        "title": "Healthcare Utilization Before Suicide Among Older Adults with Newly Diagnosed Dementia in a National Medicare Cohort.",
+        "journal": "Alzheimer's &amp; dementia. Behavior &am",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43195817/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43193915",
+        "title": "Associations of metformin-based antidiabetic combinations and Alzheimer's disease onset: a retrospective EHR cohort study.",
+        "journal": "BMC neurology",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43193915/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43193907",
+        "title": "Trajectories of memory function before and after cardiovascular disease among hypertensive patients.",
+        "journal": "BMC geriatrics",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43193907/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43193796",
+        "title": "Intrinsic capacity tracks DNA methylation clocks of biological ageing and is modifiable by omega-3 supplementation: a geroscience-anchored secondary analysis of the DO-HEALTH 2×2×2 factorial randomised controlled trial.",
+        "journal": "GeroScience",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43193796/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43193772",
+        "title": "The association between farming, cognitive function, and regional brain volumes in older adults: results from the NEIGE cohort.",
+        "journal": "Aging clinical and experimental research",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43193772/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43189522",
         "title": "Early-life factors influencing gut microbiome development vary regionally and may relate to regional variation in dementia prevalence across the United States.",
@@ -288,76 +358,6 @@
         "year": "2026",
         "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43189522/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43189410",
-        "title": "Effects of literacy training in adulthood on executive function and episodic memory: a non-randomized single-blinded controlled trial in low-educated adults.",
-        "journal": "Alzheimer's &amp; dementia (New York, N.",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43189410/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43188971",
-        "title": "Metabolic Vulnerability Index and Genetic Predisposition in Relation to Cognitive Function, Brain Structure, and Incident Dementia: A Prospective Cohort Study.",
-        "journal": "Aging cell",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43188971/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43186867",
-        "title": "Design, rationale, and baseline characteristics of the RHYTHM-BP study: a randomized pragmatic trial comparing the effectiveness of a multilevel remote monitoring intervention vs. enhanced usual care for Black primary care patients with uncontrolled hypertension.",
-        "journal": "American heart journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43186867/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43186820",
-        "title": "Parental severe depression and offspring dementia risk: A prospective study in the UK Biobank.",
-        "journal": "Journal of affective disorders",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43186820/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43185800",
-        "title": "Abstract Supplement: Biomarkers.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43185800/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43185799",
-        "title": "Abstract Supplement: Biomarkers.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43185799/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43185736",
-        "title": "Abstract Supplement: Biomarkers.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43185736/",
         "zh": "",
         "evidence": "OTHER"
       }
