@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T09:27:05.675786Z",
+  "updated": "2026-12-16T05:33:11.547736Z",
   "feeds": [
     {
       "id": "drug",
@@ -35,6 +35,26 @@
   ],
   "items": {
     "drug": [
+      {
+        "pmid": "43191671",
+        "title": "The m6A/IGF2BP2/HMGA1 Axis Promotes Proliferation and Metabolic Adaptation to Enhance Recombinant Protein Production in Chinese Hamster Ovary Cells.",
+        "journal": "FASEB journal : official publication of ",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43191671/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43188613",
+        "title": "Cotarnine and Its Derivative as Modulators of Hen Egg White Lysozyme Amyloid Formation: A Multi-Technique Study Toward Aggregation Inhibition.",
+        "journal": "Chemistry, an Asian journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43188613/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43185705",
         "title": "Abstract Supplement: Biomarkers.",
@@ -94,29 +114,79 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43185095/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43185041",
-        "title": "Abstract Supplement: Biomarkers.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43185041/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43184604",
-        "title": "Abstract Supplement: Biomarkers.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43184604/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "mech": [
+      {
+        "pmid": "43176399",
+        "title": "Cross-Disease Single-Nucleus and Spatial Transcriptomics Identify Partially Shared ISR-Associated Lipid-Remodeling Microglial Features in Alzheimer's and Parkinson's Diseases.",
+        "journal": "International journal of molecular scien",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43176399/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43176178",
+        "title": "Fluid Biomarkers in Neurodegenerative Diseases: State of the Art and Comparison of Analytical Methodologies, with Emphasis on Alzheimer's Disease.",
+        "journal": "International journal of molecular scien",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43176178/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43176018",
+        "title": "Diindolylmethane Attenuates Cognitive Impairment and Confers Neuroprotection in Rats with AlCl3-Induced Alzheimer's Disease-like Pathology.",
+        "journal": "International journal of molecular scien",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43176018/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43176009",
+        "title": "Traumatic Brain Injury, Chronic Traumatic Encephalopathy, and Alzheimer's Disease: Overlapping Phenotypes and Associations.",
+        "journal": "International journal of molecular scien",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43176009/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43174976",
+        "title": "Dietary Flavonoid Isoquercitrin Attenuates Cognitive Deficits in 3×Tg-AD Mice: Associations with Neuroinflammation and Synaptic Protein Expression.",
+        "journal": "Nutrients",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43174976/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43174940",
+        "title": "Vitamin D Supplementation and Cognitive Decline in Alzheimer's Disease: A Critical Review of the Evidence and the Role of Baseline Vitamin D Status.",
+        "journal": "Nutrients",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43174940/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43174890",
+        "title": "The Dietary Protein-Alzheimer's Axis and Brain Health: Is Ammonia the Missing Link?",
+        "journal": "Nutrients",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43174890/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43171648",
         "title": "Triptolide improves cognitive function and ameliorates neurological damage in male APP/PS1 mouse model of Alzheimer's disease.",
@@ -126,79 +196,49 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43171648/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43171516",
-        "title": "Peripheral viral infections ameliorate amyloid-beta pathology in an Alzheimer's disease mouse model.",
-        "journal": "Proceedings of the National Academy of S",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43171516/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43170996",
-        "title": "sTREM2 and GFAP mediated the association of cerebrospinal fluid GLP-1R with tau pathology in alzheimer's disease.",
-        "journal": "Aging clinical and experimental research",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43170996/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43161930",
-        "title": "Molecular and neuropathological signatures of neuronal dysfunction in Alzheimer's disease.",
-        "journal": "Translational neurodegeneration",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43161930/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43161914",
-        "title": "Alzheimer's disease biomarkers, DESH-like imaging phenotype, and tap test outcomes in idiopathic normal pressure hydrocephalus: a retrospective observational study.",
-        "journal": "Fluids and barriers of the CNS",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43161914/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43161910",
-        "title": "Human cellular models of the brain to study lipid homeostasis in Alzheimer's disease and related dementias.",
-        "journal": "Molecular neurodegeneration",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43161910/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43161856",
-        "title": "Astrocytes and cognitive resilience in Alzheimer's disease.",
-        "journal": "Journal of neuroinflammation",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43161856/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43161427",
-        "title": "Reframing Alzheimer's Disease Pathogenesis from the Amyloid Cascade Hypothesis to Mitochondrial PINK1 Centric Perspective.",
-        "journal": "Cellular and molecular neurobiology",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43161427/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "dx": [
+      {
+        "pmid": "43191918",
+        "title": "Spatiotemporal Trajectories of Plasma Biomarkers and Diffusion MRI Metrics in Parkinson Disease.",
+        "journal": "Neurology",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43191918/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43191038",
+        "title": "Machine learning and single-nucleus transcriptomics identify cell-type-specific expression alterations of a neuroinflammatory gene triad in Alzheimer's disease.",
+        "journal": "Journal of Alzheimer's disease : JAD",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43191038/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43190344",
+        "title": "Empathy Changes as an Early Prognostic Marker of Progression Along the Alzheimer's Disease Continuum in Subjective Cognitive Decline and Mild Cognitive Impairment.",
+        "journal": "European journal of neurology",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43190344/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43189070",
+        "title": "Detection of tau spatial extent using MK6240 and flortaucipir PET.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43189070/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43185799",
         "title": "Abstract Supplement: Biomarkers.",
@@ -238,49 +278,39 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43185757/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43185749",
-        "title": "Abstract Supplement: Biomarkers.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43185749/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43185732",
-        "title": "Abstract Supplement: Biomarkers.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43185732/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43185728",
-        "title": "Abstract Supplement: Biomarkers.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43185728/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43185719",
-        "title": "Abstract Supplement: Biomarkers.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43185719/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "prev": [
+      {
+        "pmid": "43189522",
+        "title": "Early-life factors influencing gut microbiome development vary regionally and may relate to regional variation in dementia prevalence across the United States.",
+        "journal": "Frontiers in aging neuroscience",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43189522/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43189410",
+        "title": "Effects of literacy training in adulthood on executive function and episodic memory: a non-randomized single-blinded controlled trial in low-educated adults.",
+        "journal": "Alzheimer's &amp; dementia (New York, N.",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43189410/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43188971",
+        "title": "Metabolic Vulnerability Index and Genetic Predisposition in Relation to Cognitive Function, Brain Structure, and Incident Dementia: A Prospective Cohort Study.",
+        "journal": "Aging cell",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43188971/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43186867",
         "title": "Design, rationale, and baseline characteristics of the RHYTHM-BP study: a randomized pragmatic trial comparing the effectiveness of a multilevel remote monitoring intervention vs. enhanced usual care for Black primary care patients with uncontrolled hypertension.",
@@ -330,39 +360,19 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43185736/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43185730",
-        "title": "Abstract Supplement: Biomarkers.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43185730/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43185727",
-        "title": "Abstract Supplement: Biomarkers.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43185727/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43185725",
-        "title": "Abstract Supplement: Biomarkers.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43185725/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "intro": [
+      {
+        "pmid": "43176009",
+        "title": "Traumatic Brain Injury, Chronic Traumatic Encephalopathy, and Alzheimer's Disease: Overlapping Phenotypes and Associations.",
+        "journal": "International journal of molecular scien",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43176009/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43161910",
         "title": "Human cellular models of the brain to study lipid homeostasis in Alzheimer's disease and related dementias.",
@@ -430,16 +440,6 @@
         "year": "2026",
         "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43137471/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43137447",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137447/",
         "zh": "",
         "evidence": "OTHER"
       }
