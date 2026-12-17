@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T20:46:08.047497Z",
+  "updated": "2026-12-17T04:35:19.320947Z",
   "feeds": [
     {
       "id": "drug",
@@ -118,6 +118,16 @@
     ],
     "mech": [
       {
+        "pmid": "43177754",
+        "title": "Interactions Between Aβ- and Tau-Associated Pathology Underlie Spatial Memory Deficits in an Age-Specific Manner in Male APPswe/PSEN1ΔE9 Mice.",
+        "journal": "Journal of neurochemistry",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43177754/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
         "pmid": "43176814",
         "title": "Coordinated Modulation of OATP1A2 and P-Glycoprotein Attenuates Intracellular Aβ1-42 Accumulation and Associated Cellular Injury In Vitro.",
         "journal": "Molecules (Basel, Switzerland)",
@@ -186,19 +196,29 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43176009/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43174976",
-        "title": "Dietary Flavonoid Isoquercitrin Attenuates Cognitive Deficits in 3×Tg-AD Mice: Associations with Neuroinflammation and Synaptic Protein Expression.",
-        "journal": "Nutrients",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43174976/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "dx": [
+      {
+        "pmid": "43198217",
+        "title": "Association of a serum N-glycan biomarker with cognitive decline in APOE4 carriers: a retrospective cohort study.",
+        "journal": "EBioMedicine",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43198217/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43197137",
+        "title": "Mycophenolic Acid Methyl Ester Improves Cognitive Dysfunction in 5 × FAD Mice by Regulating the PI3K/Akt/mTOR/GSK-3β Pathway.",
+        "journal": "Molecular neurobiology",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43197137/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43194150",
         "title": "Test-retest reliability of plasma biomarkers and digital cognitive metrics at clinically meaningful timescales.",
@@ -258,29 +278,29 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43189070/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43185799",
-        "title": "Abstract Supplement: Biomarkers.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43185799/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43185797",
-        "title": "Abstract Supplement: Biomarkers.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43185797/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "prev": [
+      {
+        "pmid": "43198584",
+        "title": "Atlas for Health-learning from the nation's health on the eve of the COVID-19 pandemic in England: the nation as a cohort study.",
+        "journal": "Lancet (London, England)",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43198584/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43197428",
+        "title": "Physical Activity and Cardiovascular Disease in Older Women: The WHISH Randomized Clinical Trial.",
+        "journal": "JAMA cardiology",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43197428/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43196271",
         "title": "Carotid endothelial dysfunction in early Alzheimer's disease: Evidence and implications.",
@@ -340,26 +360,6 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43193796/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43193772",
-        "title": "The association between farming, cognitive function, and regional brain volumes in older adults: results from the NEIGE cohort.",
-        "journal": "Aging clinical and experimental research",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43193772/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43189522",
-        "title": "Early-life factors influencing gut microbiome development vary regionally and may relate to regional variation in dementia prevalence across the United States.",
-        "journal": "Frontiers in aging neuroscience",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43189522/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "intro": [
@@ -414,32 +414,32 @@
         "evidence": "OTHER"
       },
       {
-        "pmid": "43137554",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
+        "pmid": "43133565",
+        "title": "Glucagon-like peptide-1 receptor agonists for Alzheimer's disease: translational challenges and future therapeutic strategies.",
+        "journal": "Translational neurodegeneration",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137554/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43133565/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43137482",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
+        "pmid": "43126648",
+        "title": "A New Dimension in Alzheimer's Disease Modeling: 3D Cell Cultures as Emerging Platforms for Therapeutic Screening.",
+        "journal": "The European journal of neuroscience",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137482/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43126648/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43137471",
-        "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
+        "pmid": "43117592",
+        "title": "tRNA-Derived Small RNAs in Alzheimer's Disease: Interpreting Fragmented Observations Through a Stress-Translation Framework.",
+        "journal": "Cellular and molecular neurobiology",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43137471/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43117592/",
         "zh": "",
         "evidence": "OTHER"
       }
