@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T04:35:19.320947Z",
+  "updated": "2026-12-17T17:38:43.524600Z",
   "feeds": [
     {
       "id": "drug",
@@ -35,6 +35,16 @@
   ],
   "items": {
     "drug": [
+      {
+        "pmid": "43201893",
+        "title": "Evidence-Based Therapeutic Strategies for Degenerative Neurocognitive Decline in Early Alzheimer's Disease: A Systematic Review of Randomized Controlled Trials.",
+        "journal": "Cureus",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43201893/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43196258",
         "title": "Sex, race, and ethnicity differences in the results and safety of FDA-approved anti-amyloid beta immunotherapies for Alzheimer's disease: A systematic review.",
@@ -104,19 +114,19 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43185349/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43185249",
-        "title": "Abstract Supplement: Biomarkers.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43185249/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "mech": [
+      {
+        "pmid": "43179477",
+        "title": "Brain region- and solubility-dependent proteomic signatures of neurofibrillary tangle pathology in Alzheimer's disease.",
+        "journal": "Acta neuropathologica",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43179477/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43177754",
         "title": "Interactions Between Aβ- and Tau-Associated Pathology Underlie Spatial Memory Deficits in an Age-Specific Manner in Male APPswe/PSEN1ΔE9 Mice.",
@@ -186,19 +196,29 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43176018/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43176009",
-        "title": "Traumatic Brain Injury, Chronic Traumatic Encephalopathy, and Alzheimer's Disease: Overlapping Phenotypes and Associations.",
-        "journal": "International journal of molecular scien",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43176009/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "dx": [
+      {
+        "pmid": "43201893",
+        "title": "Evidence-Based Therapeutic Strategies for Degenerative Neurocognitive Decline in Early Alzheimer's Disease: A Systematic Review of Randomized Controlled Trials.",
+        "journal": "Cureus",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43201893/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43200916",
+        "title": "Corticospinal excitability is associated with plasma Alzheimer's disease biomarkers in cognitively unimpaired elderly.",
+        "journal": "ArXiv",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43200916/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43198217",
         "title": "Association of a serum N-glycan biomarker with cognitive decline in APOE4 carriers: a retrospective cohort study.",
@@ -258,29 +278,59 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43191038/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43190344",
-        "title": "Empathy Changes as an Early Prognostic Marker of Progression Along the Alzheimer's Disease Continuum in Subjective Cognitive Decline and Mild Cognitive Impairment.",
-        "journal": "European journal of neurology",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43190344/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43189070",
-        "title": "Detection of tau spatial extent using MK6240 and flortaucipir PET.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43189070/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "prev": [
+      {
+        "pmid": "43202161",
+        "title": "Cerebral Small Vessel Disease as a Driver of Mixed Dementia: Mechanisms, Biomarkers, and Therapeutic Implications.",
+        "journal": "Cureus",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43202161/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43201666",
+        "title": "Longitudinal analysis of body weight trends in Hispanic adults during the SARS-CoV-2 virus pandemic (2019-2023): Insights from the N3C data.",
+        "journal": "Journal of clinical and translational sc",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43201666/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43200879",
+        "title": "Blood-Based Models for System-Specific Mortality Risk Estimation.",
+        "journal": "Research square",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43200879/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43200824",
+        "title": "Identifying Neurobiological Subtypes of Mild Cognitive Impairment via Similarity Network Models Based on Cortical Thickness.",
+        "journal": "Human brain mapping",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43200824/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43199456",
+        "title": "Functional brain network organization supports cognitive reserve in Alzheimer's disease.",
+        "journal": "Nature communications",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43199456/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43198584",
         "title": "Atlas for Health-learning from the nation's health on the eve of the COVID-19 pandemic in England: the nation as a cohort study.",
@@ -308,56 +358,6 @@
         "year": "2026",
         "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43196271/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43196246",
-        "title": "SARS-CoV-2 infection and the risk of incident dementia: Epidemiological evidence and underlying mechanistic pathways.",
-        "journal": "Journal of Alzheimer's disease : JAD",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43196246/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43195817",
-        "title": "Healthcare Utilization Before Suicide Among Older Adults with Newly Diagnosed Dementia in a National Medicare Cohort.",
-        "journal": "Alzheimer's &amp; dementia. Behavior &am",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43195817/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43193915",
-        "title": "Associations of metformin-based antidiabetic combinations and Alzheimer's disease onset: a retrospective EHR cohort study.",
-        "journal": "BMC neurology",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43193915/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43193907",
-        "title": "Trajectories of memory function before and after cardiovascular disease among hypertensive patients.",
-        "journal": "BMC geriatrics",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43193907/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43193796",
-        "title": "Intrinsic capacity tracks DNA methylation clocks of biological ageing and is modifiable by omega-3 supplementation: a geroscience-anchored secondary analysis of the DO-HEALTH 2×2×2 factorial randomised controlled trial.",
-        "journal": "GeroScience",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43193796/",
         "zh": "",
         "evidence": "OTHER"
       }
