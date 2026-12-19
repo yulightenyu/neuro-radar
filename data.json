@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T17:22:09.285906Z",
+  "updated": "2026-12-19T03:47:42.736164Z",
   "feeds": [
     {
       "id": "drug",
@@ -36,6 +36,16 @@
   "items": {
     "drug": [
       {
+        "pmid": "43211100",
+        "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43211100/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
         "pmid": "43209916",
         "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
         "journal": "Alzheimer's &amp; dementia : the journal",
@@ -66,57 +76,107 @@
         "evidence": "OTHER"
       },
       {
-        "pmid": "43204408",
-        "title": "Early Real‐World Experience with Lecanemab in a Canadian Academic Medical Centre.",
-        "journal": "Alzheimer's &amp; Dementia",
+        "pmid": "43201893",
+        "title": "Evidence-Based Therapeutic Strategies for Degenerative Neurocognitive Decline in Early Alzheimer's Disease: A Systematic Review of Randomized Controlled Trials.",
+        "journal": "Cureus",
         "year": "2026",
-        "month": "Dec",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43204408/",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43201893/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43204303",
-        "title": "Sex Differences in the Effects of Lecanemab in Early Alzheimer’s Disease: A Multicenter Real‐world Study in Northwestern China.",
-        "journal": "Alzheimer's &amp; Dementia",
+        "pmid": "43196258",
+        "title": "Sex, race, and ethnicity differences in the results and safety of FDA-approved anti-amyloid beta immunotherapies for Alzheimer's disease: A systematic review.",
+        "journal": "Journal of Alzheimer's disease : JAD",
         "year": "2026",
-        "month": "Dec",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43204303/",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43196258/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43204194",
-        "title": "Retrospective Case Series of Real‐world Clinical and Patient‐reported Outcomes With Lecanemab.",
-        "journal": "Alzheimer's &amp; Dementia",
+        "pmid": "43195436",
+        "title": "Donanemab and tau burden in early Alzheimer's disease: clinical evidence and prospects for combination immunotherapy.",
+        "journal": "Frontiers in aging neuroscience",
         "year": "2026",
-        "month": "Dec",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43204194/",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43195436/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43204162",
-        "title": "Real‐world Data on Use and Safety of Anti‐amyloid Monoclonal Antibodies in Alzheimer's Disease.",
-        "journal": "Alzheimer's &amp; Dementia",
+        "pmid": "43194388",
+        "title": "Sex differences in the clinical efficacy of anti-amyloid monoclonal antibodies: A meta-analysis of phase III trials in Alzheimer's disease.",
+        "journal": "Journal of Alzheimer's disease : JAD",
         "year": "2026",
-        "month": "Dec",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43204162/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43204150",
-        "title": "Does Symptomatic Pharmacotherapy Enhance Behavioral Interventions for Mild Cognitive Impairment? Evidence from the Habit Program.",
-        "journal": "Alzheimer's &amp; Dementia",
-        "year": "2026",
-        "month": "Dec",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43204150/",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43194388/",
         "zh": "",
         "evidence": "OTHER"
       }
     ],
     "mech": [
+      {
+        "pmid": "43211099",
+        "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43211099/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43211075",
+        "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43211075/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43211074",
+        "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43211074/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43210506",
+        "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43210506/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43210502",
+        "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43210502/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43210468",
+        "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43210468/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43209916",
         "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
@@ -136,69 +196,59 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43209909/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43203367",
-        "title": "SSH3 mediates microglial apoptosis in Alzheimer's disease via modulation of the p38/JNK signaling pathway.",
-        "journal": "Metabolic brain disease",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43203367/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43202038",
-        "title": "Systematic review and meta-analysis of acupuncture on cognitive function, activities of daily living and adverse reactions in patients with Alzheimer's disease.",
-        "journal": "Frontiers in neurology",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43202038/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43200198",
-        "title": "Gut-derived inflammation engages hippocampal adaptive blood-brain barrier response involving transthyretin.",
-        "journal": "Gut microbes",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43200198/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43200110",
-        "title": "White matter dysfunction in Alzheimer's disease: a convergence or divergence of hypotheses.",
-        "journal": "Alzheimer's research &amp; therapy",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43200110/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43200091",
-        "title": "Single-cell analysis reveals sex-specific ERβ regulation of neurovascular protection in the AppNL-G-F mouse model of Alzheimer's disease.",
-        "journal": "Alzheimer's research &amp; therapy",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43200091/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43199456",
-        "title": "Functional brain network organization supports cognitive reserve in Alzheimer's disease.",
-        "journal": "Nature communications",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43199456/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "dx": [
+      {
+        "pmid": "43211098",
+        "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43211098/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43211088",
+        "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43211088/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43211074",
+        "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43211074/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43210468",
+        "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43210468/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43210460",
+        "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43210460/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43210029",
         "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
@@ -228,136 +278,86 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43208651/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43208190",
-        "title": "Selectively weak spatial reasoning on digital clock drawing: associations with Alzheimer's disease biomarkers.",
-        "journal": "Alzheimer's &amp; dementia (Amsterdam, N",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43208190/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43204421",
-        "title": "Plasma p‐tau 217 Associations with Verbal Learning and Memory Performance in a Community‐Based Asian American Cohort.",
-        "journal": "Alzheimer's &amp; Dementia",
-        "year": "2026",
-        "month": "Dec",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43204421/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43204366",
-        "title": "Disentangling Cognitive Severity and Phenotype Across Dementia Syndromes with Positive Alzheimer’s Biomarkers.",
-        "journal": "Alzheimer's &amp; Dementia",
-        "year": "2026",
-        "month": "Dec",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43204366/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43204363",
-        "title": "Comparing Hispanic and Non‐Hispanic Adults with Subjective Cognitive Impairment Across Demographic and Clinical Factors.",
-        "journal": "Alzheimer's &amp; Dementia",
-        "year": "2026",
-        "month": "Dec",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43204363/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43204358",
-        "title": "Early Alzheimer's Disease Prognosis Using Baseline and Minimally Invasive Data.",
-        "journal": "Alzheimer's &amp; Dementia",
-        "year": "2026",
-        "month": "Dec",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43204358/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "prev": [
       {
-        "pmid": "43210053",
+        "pmid": "43211093",
         "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
         "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43210053/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43211093/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43210048",
+        "pmid": "43211091",
         "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
         "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43210048/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43211091/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43210045",
+        "pmid": "43211089",
         "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
         "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43210045/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43211089/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43210042",
+        "pmid": "43211085",
         "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
         "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43210042/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43211085/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43210039",
+        "pmid": "43211074",
         "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
         "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43210039/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43211074/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43209964",
+        "pmid": "43211069",
         "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
         "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43209964/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43211069/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43209907",
+        "pmid": "43211034",
         "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
         "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43209907/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43211034/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43209905",
+        "pmid": "43210503",
         "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
         "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43209905/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43210503/",
         "zh": "",
         "evidence": "OTHER"
       }
