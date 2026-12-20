@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T03:34:49.015733Z",
+  "updated": "2026-12-20T16:47:41.204319Z",
   "feeds": [
     {
       "id": "drug",
@@ -35,6 +35,16 @@
   ],
   "items": {
     "drug": [
+      {
+        "pmid": "43217443",
+        "title": "A Review of Transferrin Receptor 1 Molecular Shuttles of Monoclonal Antibodies for the Treatment of Alzheimer's Disease.",
+        "journal": "Neuropsychiatric disease and treatment",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43217443/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43213212",
         "title": "Abstract Supplement: Drug Development.",
@@ -104,19 +114,19 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43213158/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43213153",
-        "title": "Abstract Supplement: Drug Development.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43213153/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "mech": [
+      {
+        "pmid": "43211100",
+        "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43211100/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43211099",
         "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
@@ -148,6 +158,26 @@
         "evidence": "OTHER"
       },
       {
+        "pmid": "43211068",
+        "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43211068/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43211059",
+        "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43211059/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
         "pmid": "43210506",
         "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
         "journal": "Alzheimer's &amp; dementia : the journal",
@@ -166,198 +196,168 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43210502/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43210468",
-        "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43210468/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43209916",
-        "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43209916/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43209909",
-        "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43209909/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "dx": [
       {
-        "pmid": "43213210",
-        "title": "Abstract Supplement: Drug Development.",
+        "pmid": "43216195",
+        "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
         "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43213210/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43216195/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43213189",
-        "title": "Abstract Supplement: Drug Development.",
+        "pmid": "43215917",
+        "title": "Abstract Supplement: Public Health.",
         "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43213189/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43215917/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43213188",
-        "title": "Abstract Supplement: Drug Development.",
+        "pmid": "43215830",
+        "title": "Abstract Supplement: Public Health.",
         "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43213188/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43215830/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43213157",
-        "title": "Abstract Supplement: Drug Development.",
+        "pmid": "43215802",
+        "title": "Abstract Supplement: Public Health.",
         "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43213157/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43215802/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43213140",
-        "title": "Abstract Supplement: Drug Development.",
+        "pmid": "43215730",
+        "title": "Abstract Supplement: Public Health.",
         "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43213140/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43215730/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43213105",
-        "title": "Abstract Supplement: Drug Development.",
+        "pmid": "43215721",
+        "title": "Abstract Supplement: Public Health.",
         "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43213105/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43215721/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43213092",
-        "title": "Abstract Supplement: Drug Development.",
+        "pmid": "43215696",
+        "title": "Abstract Supplement: Public Health.",
         "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43213092/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43215696/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43213061",
-        "title": "Abstract Supplement: Drug Development.",
+        "pmid": "43215524",
+        "title": "Abstract Supplement: Public Health.",
         "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43213061/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43215524/",
         "zh": "",
         "evidence": "OTHER"
       }
     ],
     "prev": [
       {
-        "pmid": "43213189",
-        "title": "Abstract Supplement: Drug Development.",
+        "pmid": "43216221",
+        "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
         "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43213189/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43216221/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43213183",
-        "title": "Abstract Supplement: Drug Development.",
+        "pmid": "43216184",
+        "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
         "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43213183/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43216184/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43213176",
-        "title": "Abstract Supplement: Drug Development.",
+        "pmid": "43216179",
+        "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
         "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43213176/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43216179/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43213140",
-        "title": "Abstract Supplement: Drug Development.",
+        "pmid": "43216164",
+        "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
         "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43213140/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43216164/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43213111",
-        "title": "Abstract Supplement: Drug Development.",
+        "pmid": "43215957",
+        "title": "Abstract Supplement: Public Health.",
         "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43213111/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43215957/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43213092",
-        "title": "Abstract Supplement: Drug Development.",
+        "pmid": "43215955",
+        "title": "Abstract Supplement: Public Health.",
         "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43213092/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43215955/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43213081",
-        "title": "Abstract Supplement: Drug Development.",
+        "pmid": "43215951",
+        "title": "Abstract Supplement: Public Health.",
         "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43213081/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43215951/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43213057",
-        "title": "Abstract Supplement: Drug Development.",
+        "pmid": "43215943",
+        "title": "Abstract Supplement: Public Health.",
         "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43213057/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43215943/",
         "zh": "",
         "evidence": "OTHER"
       }
