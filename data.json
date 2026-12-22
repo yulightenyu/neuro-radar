@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T20:46:29.786942Z",
+  "updated": "2026-12-22T05:28:19.343001Z",
   "feeds": [
     {
       "id": "drug",
@@ -46,77 +46,107 @@
         "evidence": "OTHER"
       },
       {
-        "pmid": "43213212",
-        "title": "Communicating Participant Milestones To Enhance Trial Engagement And Retention In A Preclinical Alzheimer’s Trial.",
-        "journal": "Alzheimer's &amp; Dementia",
+        "pmid": "43211898",
+        "title": "Emerging molecular targets and therapeutic strategies in Alzheimer's disease: Beyond amyloid pathways.",
+        "journal": "Drug discovery today",
         "year": "2026",
-        "month": "Dec",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43213212/",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43211898/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43213211",
-        "title": "Anti‐amyloid Monoclonal Antibody Therapies ‐ Experience From A Singapore Specialist Memory Center.",
-        "journal": "Alzheimer's &amp; Dementia",
+        "pmid": "43207139",
+        "title": "Adamantane-based Derivatives as Multi-target Therapeutic Agents for Alzheimer's Disease: Recent Advances and Future Perspectives.",
+        "journal": "Mini reviews in medicinal chemistry",
         "year": "2026",
-        "month": "Dec",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43213211/",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43207139/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43213196",
-        "title": "Significant Positive Correlations Between Microstructure And Efficacy/Brain Atrophy Of Oral Valiltramiprosate In APOE4/4 MCI Subjects.",
-        "journal": "Alzheimer's &amp; Dementia",
+        "pmid": "43201893",
+        "title": "Evidence-Based Therapeutic Strategies for Degenerative Neurocognitive Decline in Early Alzheimer's Disease: A Systematic Review of Randomized Controlled Trials.",
+        "journal": "Cureus",
         "year": "2026",
-        "month": "Dec",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43213196/",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43201893/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43213194",
-        "title": "Trends in the Alzheimer's Drug Development Pipeline: 2026.",
-        "journal": "Alzheimer's &amp; Dementia",
+        "pmid": "43196258",
+        "title": "Sex, race, and ethnicity differences in the results and safety of FDA-approved anti-amyloid beta immunotherapies for Alzheimer's disease: A systematic review.",
+        "journal": "Journal of Alzheimer's disease : JAD",
         "year": "2026",
-        "month": "Dec",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43213194/",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43196258/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43213185",
-        "title": "A Precision RNA Therapy Targeting Vulnerable Brain Circuits In Tauopathies.",
-        "journal": "Alzheimer's &amp; Dementia",
+        "pmid": "43195436",
+        "title": "Donanemab and tau burden in early Alzheimer's disease: clinical evidence and prospects for combination immunotherapy.",
+        "journal": "Frontiers in aging neuroscience",
         "year": "2026",
-        "month": "Dec",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43213185/",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43195436/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43213180",
-        "title": "Targeted Delivery Of A Novel Anti‐pe3–42 Amyloid‐β Antibody Via Transferrin Receptor Shuttle For Alzheimer's Disease.",
-        "journal": "Alzheimer's &amp; Dementia",
+        "pmid": "43194388",
+        "title": "Sex differences in the clinical efficacy of anti-amyloid monoclonal antibodies: A meta-analysis of phase III trials in Alzheimer's disease.",
+        "journal": "Journal of Alzheimer's disease : JAD",
         "year": "2026",
-        "month": "Dec",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43213180/",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43194388/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43213158",
-        "title": "Efficacy And Safety Of Sodium Oligomannate And AChEIs In Alzheimer's Disease: A Meta‐analysis With Meta‐regression And TSA.",
-        "journal": "Alzheimer's &amp; Dementia",
+        "pmid": "43191671",
+        "title": "The m6A/IGF2BP2/HMGA1 Axis Promotes Proliferation and Metabolic Adaptation to Enhance Recombinant Protein Production in Chinese Hamster Ovary Cells.",
+        "journal": "FASEB journal : official publication of ",
         "year": "2026",
-        "month": "Dec",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43213158/",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43191671/",
         "zh": "",
         "evidence": "OTHER"
       }
     ],
     "mech": [
+      {
+        "pmid": "43218556",
+        "title": "A centiloid-scaled crossover of amyloid and tau influences on plasma p-Tau217 along the Alzheimer's disease continuum.",
+        "journal": "Alzheimer's research &amp; therapy",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43218556/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43216927",
+        "title": "Targeting TREM2 in Alzheimer's disease: from pathogenic mechanisms to natural product-derived therapeutic interventions.",
+        "journal": "Translational neurodegeneration",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43216927/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43216095",
+        "title": "Sleep-disordered breathing is associated with Blood-brain barrier markers across the Alzheimer's disease spectrum.",
+        "journal": "Aging clinical and experimental research",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43216095/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43207670",
         "title": "SLC17A9 as a shared inflammation-associated candidate gene in periodontitis and Alzheimer's disease: bioinformatics analysis and experimental validation.",
@@ -166,39 +196,19 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43202038/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43201688",
-        "title": "Histone modifications in dysregulated microglial reactivity in Alzheimer's disease: a cross-modification appraisal of inflammation and amyloid-β handling.",
-        "journal": "Frontiers in immunology",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43201688/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43200198",
-        "title": "Gut-derived inflammation engages hippocampal adaptive blood-brain barrier response involving transthyretin.",
-        "journal": "Gut microbes",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43200198/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43200181",
-        "title": "PERK activation occurs predominantly in neurons with immature tau tangles across Braak stages in the human Alzheimer's disease hippocampus.",
-        "journal": "Acta neuropathologica communications",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43200181/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "dx": [
+      {
+        "pmid": "43218556",
+        "title": "A centiloid-scaled crossover of amyloid and tau influences on plasma p-Tau217 along the Alzheimer's disease continuum.",
+        "journal": "Alzheimer's research &amp; therapy",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43218556/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43214000",
         "title": "Sleep disturbance, intrinsic capacity, plasma p-tau217, and IL-6 in community-dwelling older adults: A cross-sectional study.",
@@ -210,77 +220,77 @@
         "evidence": "OTHER"
       },
       {
-        "pmid": "43215917",
-        "title": "The Association Between Plasma p‐tau217, Sleep, and Speech Rate Over Time in Cognitively Unimpaired Older Adults.",
-        "journal": "Alzheimer's &amp; Dementia",
+        "pmid": "43208651",
+        "title": "Advancing multimodal fluorescent strategies for β-amyloid oligomer detection toward early Alzheimer's diagnostics.",
+        "journal": "RSC medicinal chemistry",
         "year": "2026",
-        "month": "Dec",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43215917/",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43208651/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43215830",
-        "title": "From Presentation to Diagnosis: Real World Outcomes of Patients Presenting with Cognitive Symptoms in Primary Care.",
-        "journal": "Alzheimer's &amp; Dementia",
+        "pmid": "43208190",
+        "title": "Selectively weak spatial reasoning on digital clock drawing: associations with Alzheimer's disease biomarkers.",
+        "journal": "Alzheimer's &amp; dementia (Amsterdam, N",
         "year": "2026",
-        "month": "Dec",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43215830/",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43208190/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43215802",
-        "title": "Integrating Cognitive Testing and Plasma p‐tau217 for Alzheimer’s Disease Screening in Primary Care in the Brazilian Unified Health System.",
-        "journal": "Alzheimer's &amp; Dementia",
+        "pmid": "43201893",
+        "title": "Evidence-Based Therapeutic Strategies for Degenerative Neurocognitive Decline in Early Alzheimer's Disease: A Systematic Review of Randomized Controlled Trials.",
+        "journal": "Cureus",
         "year": "2026",
-        "month": "Dec",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43215802/",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43201893/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43215730",
-        "title": "Demographic Associations with Plasma Biomarkers in a Cohort of African Americans.",
-        "journal": "Alzheimer's &amp; Dementia",
+        "pmid": "43200916",
+        "title": "Corticospinal excitability is associated with plasma Alzheimer's disease biomarkers in cognitively unimpaired elderly.",
+        "journal": "ArXiv",
         "year": "2026",
-        "month": "Dec",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43215730/",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43200916/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43215721",
-        "title": "The Bipold Study: A Multimodal Longitudinal Cohort to Predict Dementia Risk in Bipolar Disorder.",
-        "journal": "Alzheimer's &amp; Dementia",
+        "pmid": "43198217",
+        "title": "Association of a serum N-glycan biomarker with cognitive decline in APOE4 carriers: a retrospective cohort study.",
+        "journal": "EBioMedicine",
         "year": "2026",
-        "month": "Dec",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43215721/",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43198217/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43215696",
-        "title": "Update on The Dementia Trials Accelerator: UK Services for Clinical Trials in Dementia and Related Disorders.",
-        "journal": "Alzheimer's &amp; Dementia",
+        "pmid": "43197978",
+        "title": "Association of Mass Spectrometry-Based Plasma Biomarkers With Postmortem Alzheimer Disease Neuropathology.",
+        "journal": "Neurology",
         "year": "2026",
-        "month": "Dec",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43215696/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43215524",
-        "title": "A Mixed‐method Approach in Validating the Social Determinants of Health and Lifestyle Factors Assessments for Dementia Studies in Africa.",
-        "journal": "Alzheimer's &amp; Dementia",
-        "year": "2026",
-        "month": "Dec",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43215524/",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43197978/",
         "zh": "",
         "evidence": "OTHER"
       }
     ],
     "prev": [
+      {
+        "pmid": "43222591",
+        "title": "Longitudinal evidence that helminth infection lowers cardiometabolic risk in the Tsimane, attenuated by the APOE-E4 allele.",
+        "journal": "Proceedings of the National Academy of S",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43222591/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43219528",
         "title": "Lifetime risk and life-years lost for cardiovascular diseases in Sweden: a nationwide registry-based study.",
@@ -348,16 +358,6 @@
         "year": "2026",
         "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43214363/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43214000",
-        "title": "Sleep disturbance, intrinsic capacity, plasma p-tau217, and IL-6 in community-dwelling older adults: A cross-sectional study.",
-        "journal": "Alzheimer's &amp; dementia (Amsterdam, N",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43214000/",
         "zh": "",
         "evidence": "OTHER"
       }
