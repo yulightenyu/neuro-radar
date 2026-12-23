@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T18:43:54.632071Z",
+  "updated": "2026-12-23T04:43:17.577666Z",
   "feeds": [
     {
       "id": "drug",
@@ -34,78 +34,89 @@
     }
   ],
   "items": {
-    "drug": [],
+    "drug": [
+      {
+        "pmid": "43217443",
+        "title": "A Review of Transferrin Receptor 1 Molecular Shuttles of Monoclonal Antibodies for the Treatment of Alzheimer's Disease.",
+        "journal": "Neuropsychiatric disease and treatment",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43217443/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43211898",
+        "title": "Emerging molecular targets and therapeutic strategies in Alzheimer's disease: Beyond amyloid pathways.",
+        "journal": "Drug discovery today",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43211898/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43207139",
+        "title": "Adamantane-based Derivatives as Multi-target Therapeutic Agents for Alzheimer's Disease: Recent Advances and Future Perspectives.",
+        "journal": "Mini reviews in medicinal chemistry",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43207139/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43201893",
+        "title": "Evidence-Based Therapeutic Strategies for Degenerative Neurocognitive Decline in Early Alzheimer's Disease: A Systematic Review of Randomized Controlled Trials.",
+        "journal": "Cureus",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43201893/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43196258",
+        "title": "Sex, race, and ethnicity differences in the results and safety of FDA-approved anti-amyloid beta immunotherapies for Alzheimer's disease: A systematic review.",
+        "journal": "Journal of Alzheimer's disease : JAD",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43196258/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43195436",
+        "title": "Donanemab and tau burden in early Alzheimer's disease: clinical evidence and prospects for combination immunotherapy.",
+        "journal": "Frontiers in aging neuroscience",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43195436/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43194388",
+        "title": "Sex differences in the clinical efficacy of anti-amyloid monoclonal antibodies: A meta-analysis of phase III trials in Alzheimer's disease.",
+        "journal": "Journal of Alzheimer's disease : JAD",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43194388/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43191671",
+        "title": "The m6A/IGF2BP2/HMGA1 Axis Promotes Proliferation and Metabolic Adaptation to Enhance Recombinant Protein Production in Chinese Hamster Ovary Cells.",
+        "journal": "FASEB journal : official publication of ",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43191671/",
+        "zh": "",
+        "evidence": "OTHER"
+      }
+    ],
     "mech": [
-      {
-        "pmid": "43226552",
-        "title": "Abstract Supplement: Technology and Dementia Preconference.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43226552/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43226544",
-        "title": "Abstract Supplement: Technology and Dementia Preconference.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43226544/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43226532",
-        "title": "Abstract Supplement: Technology and Dementia Preconference.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43226532/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43226528",
-        "title": "Abstract Supplement: Technology and Dementia Preconference.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43226528/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43226526",
-        "title": "Abstract Supplement: Technology and Dementia Preconference.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43226526/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43226506",
-        "title": "Abstract Supplement: Technology and Dementia Preconference.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43226506/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43226492",
-        "title": "Abstract Supplement: Technology and Dementia Preconference.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43226492/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
       {
         "pmid": "43226341",
         "title": "Advanced quantitative mapping of Alzheimer's disease neuropathology and microglial activation in post-mortem hippocampal tissue.",
@@ -115,76 +126,208 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43226341/",
         "zh": "",
         "evidence": "OTHER"
+      },
+      {
+        "pmid": "43226285",
+        "title": "Health care use and cost associated with depression among people with Alzheimer disease: A retrospective cohort analysis.",
+        "journal": "Journal of managed care &amp; specialty ",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43226285/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43226234",
+        "title": "Gender/sex differences in associations of tau-vulnerable unhealthy white matter connectivity and cognitive testing: A cross-sectional analysis.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43226234/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43224505",
+        "title": "Locus coeruleus activity is related to sleep and 24-h rest-activity rhythms in the context of plasma Alzheimer's disease markers: a 7T MRI study of older individuals.",
+        "journal": "Alzheimer's research &amp; therapy",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43224505/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43218556",
+        "title": "A centiloid-scaled crossover of amyloid and tau influences on plasma p-Tau217 along the Alzheimer's disease continuum.",
+        "journal": "Alzheimer's research &amp; therapy",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43218556/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43216927",
+        "title": "Targeting TREM2 in Alzheimer's disease: from pathogenic mechanisms to natural product-derived therapeutic interventions.",
+        "journal": "Translational neurodegeneration",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43216927/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43216095",
+        "title": "Sleep-disordered breathing is associated with Blood-brain barrier markers across the Alzheimer's disease spectrum.",
+        "journal": "Aging clinical and experimental research",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43216095/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43207670",
+        "title": "SLC17A9 as a shared inflammation-associated candidate gene in periodontitis and Alzheimer's disease: bioinformatics analysis and experimental validation.",
+        "journal": "Frontiers in cellular and infection micr",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43207670/",
+        "zh": "",
+        "evidence": "OTHER"
       }
     ],
     "dx": [
       {
-        "pmid": "43226742",
-        "title": "Abstract Supplement: Technology and Dementia Preconference.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
+        "pmid": "43225020",
+        "title": "Diurnal movement patterns are associated with cognitive function and Alzheimer's disease-related biomarkers.",
+        "journal": "The journals of gerontology. Series A, B",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43226742/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43225020/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43226546",
-        "title": "Abstract Supplement: Technology and Dementia Preconference.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
+        "pmid": "43224505",
+        "title": "Locus coeruleus activity is related to sleep and 24-h rest-activity rhythms in the context of plasma Alzheimer's disease markers: a 7T MRI study of older individuals.",
+        "journal": "Alzheimer's research &amp; therapy",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43226546/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43224505/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43226538",
-        "title": "Abstract Supplement: Technology and Dementia Preconference.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
+        "pmid": "43218556",
+        "title": "A centiloid-scaled crossover of amyloid and tau influences on plasma p-Tau217 along the Alzheimer's disease continuum.",
+        "journal": "Alzheimer's research &amp; therapy",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43226538/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43218556/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43226532",
-        "title": "Abstract Supplement: Technology and Dementia Preconference.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
+        "pmid": "43214000",
+        "title": "Sleep disturbance, intrinsic capacity, plasma p-tau217, and IL-6 in community-dwelling older adults: A cross-sectional study.",
+        "journal": "Alzheimer's &amp; dementia (Amsterdam, N",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43226532/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43214000/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43226528",
-        "title": "Abstract Supplement: Technology and Dementia Preconference.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
+        "pmid": "43208651",
+        "title": "Advancing multimodal fluorescent strategies for β-amyloid oligomer detection toward early Alzheimer's diagnostics.",
+        "journal": "RSC medicinal chemistry",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43226528/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43208651/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43226493",
-        "title": "Abstract Supplement: Technology and Dementia Preconference.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
+        "pmid": "43208190",
+        "title": "Selectively weak spatial reasoning on digital clock drawing: associations with Alzheimer's disease biomarkers.",
+        "journal": "Alzheimer's &amp; dementia (Amsterdam, N",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43226493/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43208190/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43226492",
-        "title": "Abstract Supplement: Technology and Dementia Preconference.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
+        "pmid": "43201893",
+        "title": "Evidence-Based Therapeutic Strategies for Degenerative Neurocognitive Decline in Early Alzheimer's Disease: A Systematic Review of Randomized Controlled Trials.",
+        "journal": "Cureus",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43226492/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43201893/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43200916",
+        "title": "Corticospinal excitability is associated with plasma Alzheimer's disease biomarkers in cognitively unimpaired elderly.",
+        "journal": "ArXiv",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43200916/",
+        "zh": "",
+        "evidence": "OTHER"
+      }
+    ],
+    "prev": [
+      {
+        "pmid": "43228407",
+        "title": "Frail older people talking about pain and how pain impacts on their quality of life and independence: a secondary qualitative analysis.",
+        "journal": "BMJ open",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43228407/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43228025",
+        "title": "Preoperative Circulating Calcitonin and Onset of Postoperative Atrial Fibrillation After Cardiac Surgery.",
+        "journal": "Heart rhythm",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43228025/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43227225",
+        "title": "Left Atrial Appendage Occlusion and Mental Health Outcomes.",
+        "journal": "Journal of cardiovascular electrophysiol",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43227225/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43226793",
+        "title": "Multiregional Brain Asymmetry Index to Identify Cognitive Resilience in Mild Cognitive Impairment Subjects at High-Risk of Progression to Dementia.",
+        "journal": "Aging and disease",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43226793/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43225732",
+        "title": "Respiratory syncytial virus in hospitalised adults in Ontario who would have been excluded from vaccine trials.",
+        "journal": "ERJ open research",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43225732/",
         "zh": "",
         "evidence": "OTHER"
       },
@@ -197,86 +340,24 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43225020/",
         "zh": "",
         "evidence": "OTHER"
-      }
-    ],
-    "prev": [
+      },
       {
-        "pmid": "43226551",
-        "title": "Abstract Supplement: Technology and Dementia Preconference.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
+        "pmid": "43224607",
+        "title": "Impact of Caregiver Support, Perception, and Health on Receiving Annual Wellness Visit by Medicare Enrollees.",
+        "journal": "The Gerontologist",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43226551/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43224607/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43226543",
-        "title": "Abstract Supplement: Technology and Dementia Preconference.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
+        "pmid": "43224302",
+        "title": "A pilot evaluation of a preventive intervention to support mental health among dementia caregivers: a controlled longitudinal study.",
+        "journal": "BMC public health",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43226543/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43226541",
-        "title": "Abstract Supplement: Technology and Dementia Preconference.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43226541/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43226540",
-        "title": "Abstract Supplement: Technology and Dementia Preconference.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43226540/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43226518",
-        "title": "Abstract Supplement: Technology and Dementia Preconference.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43226518/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43226510",
-        "title": "Abstract Supplement: Technology and Dementia Preconference.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43226510/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43226504",
-        "title": "Abstract Supplement: Technology and Dementia Preconference.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43226504/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43226498",
-        "title": "Abstract Supplement: Technology and Dementia Preconference.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43226498/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43224302/",
         "zh": "",
         "evidence": "OTHER"
       }
