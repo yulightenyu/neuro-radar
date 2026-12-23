@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T04:43:17.577666Z",
+  "updated": "2026-12-23T18:38:56.612460Z",
   "feeds": [
     {
       "id": "drug",
@@ -118,87 +118,117 @@
     ],
     "mech": [
       {
-        "pmid": "43226341",
-        "title": "Advanced quantitative mapping of Alzheimer's disease neuropathology and microglial activation in post-mortem hippocampal tissue.",
-        "journal": "Scientific reports",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43226341/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43226285",
-        "title": "Health care use and cost associated with depression among people with Alzheimer disease: A retrospective cohort analysis.",
-        "journal": "Journal of managed care &amp; specialty ",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43226285/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43226234",
-        "title": "Gender/sex differences in associations of tau-vulnerable unhealthy white matter connectivity and cognitive testing: A cross-sectional analysis.",
+        "pmid": "43230932",
+        "title": "Interleukin-2 dosing frequency shapes plasma and cerebrospinal fluid proteomic responses in Alzheimer's disease.",
         "journal": "Alzheimer's &amp; dementia : the journal",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43226234/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43230932/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43224505",
-        "title": "Locus coeruleus activity is related to sleep and 24-h rest-activity rhythms in the context of plasma Alzheimer's disease markers: a 7T MRI study of older individuals.",
+        "pmid": "43229657",
+        "title": "Genotype-dependent transcriptomic and proteomic responses to chronic low-dose ketamine in the hippocampus of wild-type and Alzheimer's disease model mice.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43229657/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43229651",
+        "title": "Mechanistic AI uncovers disrupted neural synchrony as a generalizable biomarker across neurodegenerative diseases.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43229651/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43229324",
+        "title": "Reducing Alzheimer's diagnostic uncertainty with a sequential plasma p-tau217 workflow in real-world memory clinic practice.",
         "journal": "Alzheimer's research &amp; therapy",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43224505/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43229324/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43218556",
-        "title": "A centiloid-scaled crossover of amyloid and tau influences on plasma p-Tau217 along the Alzheimer's disease continuum.",
+        "pmid": "43229322",
+        "title": "Region-specific proteomic analysis of aging rhesus macaques following chronic glutamate-carboxypeptidase-II (GCPII) inhibition elucidates potential treatment strategies for sporadic Alzheimer's disease.",
+        "journal": "Acta neuropathologica communications",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43229322/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43229280",
+        "title": "Integrating genetically predicted transcriptomic signatures with longitudinal real-world data for drug repurposing in Alzheimer's disease.",
         "journal": "Alzheimer's research &amp; therapy",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43218556/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43229280/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43216927",
-        "title": "Targeting TREM2 in Alzheimer's disease: from pathogenic mechanisms to natural product-derived therapeutic interventions.",
-        "journal": "Translational neurodegeneration",
+        "pmid": "43229258",
+        "title": "TNFR2 agonist treatment differentially affects neuropathology and neuroimmune responses in male and female 3xTg-AD mice.",
+        "journal": "Alzheimer's research &amp; therapy",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43216927/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43229258/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43216095",
-        "title": "Sleep-disordered breathing is associated with Blood-brain barrier markers across the Alzheimer's disease spectrum.",
-        "journal": "Aging clinical and experimental research",
+        "pmid": "43229041",
+        "title": "Association between eye movement behavioral indicators and plasma p-tau217.",
+        "journal": "BMC neurology",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43216095/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43207670",
-        "title": "SLC17A9 as a shared inflammation-associated candidate gene in periodontitis and Alzheimer's disease: bioinformatics analysis and experimental validation.",
-        "journal": "Frontiers in cellular and infection micr",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43207670/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43229041/",
         "zh": "",
         "evidence": "OTHER"
       }
     ],
     "dx": [
+      {
+        "pmid": "43229324",
+        "title": "Reducing Alzheimer's diagnostic uncertainty with a sequential plasma p-tau217 workflow in real-world memory clinic practice.",
+        "journal": "Alzheimer's research &amp; therapy",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43229324/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43229306",
+        "title": "Higher HDL cholesterol is associated with greater amyloid-β oligomerization in older adults.",
+        "journal": "Alzheimer's research &amp; therapy",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43229306/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43229041",
+        "title": "Association between eye movement behavioral indicators and plasma p-tau217.",
+        "journal": "BMC neurology",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43229041/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43225020",
         "title": "Diurnal movement patterns are associated with cognitive function and Alzheimer's disease-related biomarkers.",
@@ -248,39 +278,39 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43208651/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43208190",
-        "title": "Selectively weak spatial reasoning on digital clock drawing: associations with Alzheimer's disease biomarkers.",
-        "journal": "Alzheimer's &amp; dementia (Amsterdam, N",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43208190/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43201893",
-        "title": "Evidence-Based Therapeutic Strategies for Degenerative Neurocognitive Decline in Early Alzheimer's Disease: A Systematic Review of Randomized Controlled Trials.",
-        "journal": "Cureus",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43201893/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43200916",
-        "title": "Corticospinal excitability is associated with plasma Alzheimer's disease biomarkers in cognitively unimpaired elderly.",
-        "journal": "ArXiv",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43200916/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "prev": [
+      {
+        "pmid": "43229306",
+        "title": "Higher HDL cholesterol is associated with greater amyloid-β oligomerization in older adults.",
+        "journal": "Alzheimer's research &amp; therapy",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43229306/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43229294",
+        "title": "Education, cognitive reserve and brain pathology in aging and Alzheimer's disease: evidence from preclinical and symptomatic cohorts.",
+        "journal": "Alzheimer's research &amp; therapy",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43229294/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43229013",
+        "title": "Transitions and predictive factors of cognitive frailty states in rural older adults: a prospective cohort study.",
+        "journal": "BMC geriatrics",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43229013/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43228407",
         "title": "Frail older people talking about pain and how pain impacts on their quality of life and independence: a secondary qualitative analysis.",
@@ -328,36 +358,6 @@
         "year": "2026",
         "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43225732/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43225020",
-        "title": "Diurnal movement patterns are associated with cognitive function and Alzheimer's disease-related biomarkers.",
-        "journal": "The journals of gerontology. Series A, B",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43225020/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43224607",
-        "title": "Impact of Caregiver Support, Perception, and Health on Receiving Annual Wellness Visit by Medicare Enrollees.",
-        "journal": "The Gerontologist",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43224607/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43224302",
-        "title": "A pilot evaluation of a preventive intervention to support mental health among dementia caregivers: a controlled longitudinal study.",
-        "journal": "BMC public health",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43224302/",
         "zh": "",
         "evidence": "OTHER"
       }
