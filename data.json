@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T04:48:59.152687Z",
+  "updated": "2026-12-24T18:17:03.164152Z",
   "feeds": [
     {
       "id": "drug",
@@ -118,6 +118,46 @@
     ],
     "mech": [
       {
+        "pmid": "43238138",
+        "title": "Aging, Hyperexcitability, and Neuroinflammation as Drivers of Late-Onset Epilepsy.",
+        "journal": "Cells",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43238138/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43237410",
+        "title": "14-3-3ζ (YWHAZ) as a Molecular Hub and Candidate Biomarker Linking Amyloid-Tau Pathology and Clinical Progression in Alzheimer's Disease.",
+        "journal": "CNS neuroscience &amp; therapeutics",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43237410/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43235058",
+        "title": "Gut microbiota as a participant: oral melatonin links to ferroptosis to rescue Alzheimer's disease brain and colon in iron overload.",
+        "journal": "Molecular medicine (Cambridge, Mass.)",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43235058/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43234798",
+        "title": "In Vivo Assessment of Cell Type-Specific Microstructural Remodeling in Alzheimer's Disease Using Time-Dependent Diffusion-Weighted MR Spectroscopy.",
+        "journal": "NMR in biomedicine",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43234798/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
         "pmid": "43232144",
         "title": "Prediction of Multiple Distinct Post Mortem Neuropathology Using in Vivo Brain MRI and Automated Machine Learning.",
         "journal": "Annual International Conference of the I",
@@ -156,49 +196,59 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43230932/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43229657",
-        "title": "Genotype-dependent transcriptomic and proteomic responses to chronic low-dose ketamine in the hippocampus of wild-type and Alzheimer's disease model mice.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43229657/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43229651",
-        "title": "Mechanistic AI uncovers disrupted neural synchrony as a generalizable biomarker across neurodegenerative diseases.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43229651/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43229324",
-        "title": "Reducing Alzheimer's diagnostic uncertainty with a sequential plasma p-tau217 workflow in real-world memory clinic practice.",
-        "journal": "Alzheimer's research &amp; therapy",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43229324/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43229322",
-        "title": "Region-specific proteomic analysis of aging rhesus macaques following chronic glutamate-carboxypeptidase-II (GCPII) inhibition elucidates potential treatment strategies for sporadic Alzheimer's disease.",
-        "journal": "Acta neuropathologica communications",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43229322/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "dx": [
+      {
+        "pmid": "43238865",
+        "title": "Precision Diagnostics in Alzheimer's Disease: Hierarchical Multimodal Architecture and Modality Saturation in the NACC Cohort.",
+        "journal": "Journal of personalized medicine",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43238865/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43238257",
+        "title": "The Neuroradiologist in the Era of Anti-Amyloid Therapies: A Perspective on MRI Protocols, ARIA Surveillance, and Clinical Realities.",
+        "journal": "Clinics and practice",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43238257/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43237923",
+        "title": "A Self-Propelled Microfluidic Chip: Magnetic Nanoprobes for Electrochemical p-Tau217 Protein Detection.",
+        "journal": "Biosensors",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43237923/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43237913",
+        "title": "Multiplexed Surface Plasmon Resonance Imaging for Simultaneous Detection of Six Alzheimer's Disease-Associated Plasma Biomarkers, Analytical Characterization and an Exploratory Case-Control Study.",
+        "journal": "Biosensors",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43237913/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43236750",
+        "title": "Plasma Phosphorylated Tau 217 and Microtubule-Binding Region Phosphorylated Tau 243 Reflect Cognitive Impairment in Patients Following Acute Myocardial Infarction.",
+        "journal": "Clinical interventions in aging",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43236750/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43234798",
         "title": "In Vivo Assessment of Cell Type-Specific Microstructural Remodeling in Alzheimer's Disease Using Time-Dependent Diffusion-Weighted MR Spectroscopy.",
@@ -228,59 +278,29 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43229324/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43229306",
-        "title": "Higher HDL cholesterol is associated with greater amyloid-β oligomerization in older adults.",
-        "journal": "Alzheimer's research &amp; therapy",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43229306/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43229041",
-        "title": "Association between eye movement behavioral indicators and plasma p-tau217.",
-        "journal": "BMC neurology",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43229041/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43225020",
-        "title": "Diurnal movement patterns are associated with cognitive function and Alzheimer's disease-related biomarkers.",
-        "journal": "The journals of gerontology. Series A, B",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43225020/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43224505",
-        "title": "Locus coeruleus activity is related to sleep and 24-h rest-activity rhythms in the context of plasma Alzheimer's disease markers: a 7T MRI study of older individuals.",
-        "journal": "Alzheimer's research &amp; therapy",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43224505/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43218556",
-        "title": "A centiloid-scaled crossover of amyloid and tau influences on plasma p-Tau217 along the Alzheimer's disease continuum.",
-        "journal": "Alzheimer's research &amp; therapy",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43218556/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "prev": [
+      {
+        "pmid": "43238626",
+        "title": "Implementation Adaptations of a Fully Digital Dyadic Physical Activity Intervention for Older Adults with and Without Dementia: A Prospective Observational Study.",
+        "journal": "Geriatrics (Basel, Switzerland)",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43238626/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43235662",
+        "title": "[Related factors of motoric cognitive risk syndrome among middle-aged and elderly adults in island of Zhejiang Province].",
+        "journal": "Zhonghua liu xing bing xue za zhi = Zhon",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43235662/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43234292",
         "title": "Examining the longitudinal associations between blood-based biomarkers of brain amyloid, neurodegeneration, and neuroinflammation with depressive symptoms.",
@@ -340,29 +360,19 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43232691/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43229306",
-        "title": "Higher HDL cholesterol is associated with greater amyloid-β oligomerization in older adults.",
-        "journal": "Alzheimer's research &amp; therapy",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43229306/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43229294",
-        "title": "Education, cognitive reserve and brain pathology in aging and Alzheimer's disease: evidence from preclinical and symptomatic cohorts.",
-        "journal": "Alzheimer's research &amp; therapy",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43229294/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "intro": [
+      {
+        "pmid": "43238138",
+        "title": "Aging, Hyperexcitability, and Neuroinflammation as Drivers of Late-Onset Epilepsy.",
+        "journal": "Cells",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43238138/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43203415",
         "title": "Gut Microbiota and Alzheimer's Disease: A Comparative Bibliometric Analysis of Web of Science and Scopus with Visual Mapping of Research Trajectories (2010-2025).",
@@ -430,16 +440,6 @@
         "year": "2026",
         "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43147343/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43133565",
-        "title": "Glucagon-like peptide-1 receptor agonists for Alzheimer's disease: translational challenges and future therapeutic strategies.",
-        "journal": "Translational neurodegeneration",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43133565/",
         "zh": "",
         "evidence": "OTHER"
       }
