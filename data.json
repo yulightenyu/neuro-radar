@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T18:38:56.612460Z",
+  "updated": "2026-12-24T04:48:59.152687Z",
   "feeds": [
     {
       "id": "drug",
@@ -118,6 +118,36 @@
     ],
     "mech": [
       {
+        "pmid": "43232144",
+        "title": "Prediction of Multiple Distinct Post Mortem Neuropathology Using in Vivo Brain MRI and Automated Machine Learning.",
+        "journal": "Annual International Conference of the I",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43232144/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43231952",
+        "title": "Evaluation of Foundation Models and Class Imbalance Strategies for Amyloid Plaque Segmentation.",
+        "journal": "Annual International Conference of the I",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43231952/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43231361",
+        "title": "An Approach for Identifying IGH Variants from isoD7-Aβ-Specific B Cells in Elderly Donors Based on Sorting and Immunoglobulin Repertoire Analysis.",
+        "journal": "Doklady. Biochemistry and biophysics",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43231361/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
         "pmid": "43230932",
         "title": "Interleukin-2 dosing frequency shapes plasma and cerebrospinal fluid proteomic responses in Alzheimer's disease.",
         "journal": "Alzheimer's &amp; dementia : the journal",
@@ -166,39 +196,29 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43229322/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43229280",
-        "title": "Integrating genetically predicted transcriptomic signatures with longitudinal real-world data for drug repurposing in Alzheimer's disease.",
-        "journal": "Alzheimer's research &amp; therapy",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43229280/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43229258",
-        "title": "TNFR2 agonist treatment differentially affects neuropathology and neuroimmune responses in male and female 3xTg-AD mice.",
-        "journal": "Alzheimer's research &amp; therapy",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43229258/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43229041",
-        "title": "Association between eye movement behavioral indicators and plasma p-tau217.",
-        "journal": "BMC neurology",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43229041/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "dx": [
+      {
+        "pmid": "43234798",
+        "title": "In Vivo Assessment of Cell Type-Specific Microstructural Remodeling in Alzheimer's Disease Using Time-Dependent Diffusion-Weighted MR Spectroscopy.",
+        "journal": "NMR in biomedicine",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43234798/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43231322",
+        "title": "Immuno-DNAzyme Cascade Nanopore Assay for Alzheimer's Disease Biomarker p-Tau217 in Human Serum.",
+        "journal": "Analytical chemistry",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43231322/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43229324",
         "title": "Reducing Alzheimer's diagnostic uncertainty with a sequential plasma p-tau217 workflow in real-world memory clinic practice.",
@@ -258,29 +278,69 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43218556/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43214000",
-        "title": "Sleep disturbance, intrinsic capacity, plasma p-tau217, and IL-6 in community-dwelling older adults: A cross-sectional study.",
-        "journal": "Alzheimer's &amp; dementia (Amsterdam, N",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43214000/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43208651",
-        "title": "Advancing multimodal fluorescent strategies for β-amyloid oligomer detection toward early Alzheimer's diagnostics.",
-        "journal": "RSC medicinal chemistry",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43208651/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "prev": [
+      {
+        "pmid": "43234292",
+        "title": "Examining the longitudinal associations between blood-based biomarkers of brain amyloid, neurodegeneration, and neuroinflammation with depressive symptoms.",
+        "journal": "Biological psychiatry",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43234292/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43234114",
+        "title": "Population attributable fractions of major risk factors for Alzheimer's disease in U.S. older adults.",
+        "journal": "Experimental gerontology",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43234114/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43233947",
+        "title": "Multi-site MRI analysis of regional differences in brain morphometry associated with age, hearing loss, and tinnitus across the adult lifespan.",
+        "journal": "Neurobiology of aging",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43233947/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43233022",
+        "title": "An Attention-Based Framework for Alzheimer's Disease Classification Using Resting-State fMRI.",
+        "journal": "Annual International Conference of the I",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43233022/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43232847",
+        "title": "Electrodermal-Centered Multimodal Prediction of Agitation in People Living with Dementia.",
+        "journal": "Annual International Conference of the I",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43232847/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43232691",
+        "title": "Sleep EEG Signal Criticality as a Non-Invasive Predictor of Cognitive Decline in Dementia.",
+        "journal": "Annual International Conference of the I",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43232691/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43229306",
         "title": "Higher HDL cholesterol is associated with greater amyloid-β oligomerization in older adults.",
@@ -298,66 +358,6 @@
         "year": "2026",
         "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43229294/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43229013",
-        "title": "Transitions and predictive factors of cognitive frailty states in rural older adults: a prospective cohort study.",
-        "journal": "BMC geriatrics",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43229013/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43228407",
-        "title": "Frail older people talking about pain and how pain impacts on their quality of life and independence: a secondary qualitative analysis.",
-        "journal": "BMJ open",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43228407/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43228025",
-        "title": "Preoperative Circulating Calcitonin and Onset of Postoperative Atrial Fibrillation After Cardiac Surgery.",
-        "journal": "Heart rhythm",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43228025/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43227225",
-        "title": "Left Atrial Appendage Occlusion and Mental Health Outcomes.",
-        "journal": "Journal of cardiovascular electrophysiol",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43227225/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43226793",
-        "title": "Multiregional Brain Asymmetry Index to Identify Cognitive Resilience in Mild Cognitive Impairment Subjects at High-Risk of Progression to Dementia.",
-        "journal": "Aging and disease",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43226793/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43225732",
-        "title": "Respiratory syncytial virus in hospitalised adults in Ontario who would have been excluded from vaccine trials.",
-        "journal": "ERJ open research",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43225732/",
         "zh": "",
         "evidence": "OTHER"
       }
