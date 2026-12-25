@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T18:17:03.164152Z",
+  "updated": "2026-12-25T04:33:30.917871Z",
   "feeds": [
     {
       "id": "drug",
@@ -118,6 +118,36 @@
     ],
     "mech": [
       {
+        "pmid": "43239668",
+        "title": "Rapamycin enhances synaptic and cognitive function via brain-derived neurotrophic factor-tropomyosin receptor kinase B signaling in an experimental Alzheimer's disease model.",
+        "journal": "Behavioural pharmacology",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43239668/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43238205",
+        "title": "Lysosomal Failure as an Early Driver and Therapeutic Target in Alzheimer's Disease.",
+        "journal": "Cells",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43238205/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43238145",
+        "title": "The Glycogen Paradox in Alzheimer's Disease: Divergent Neuronal and Microglial Roles in Tau Toxicity, Autophagy, and Amyloid-β Clearance.",
+        "journal": "Cells",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43238145/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
         "pmid": "43238138",
         "title": "Aging, Hyperexcitability, and Neuroinflammation as Drivers of Late-Onset Epilepsy.",
         "journal": "Cells",
@@ -166,39 +196,19 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43232144/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43231952",
-        "title": "Evaluation of Foundation Models and Class Imbalance Strategies for Amyloid Plaque Segmentation.",
-        "journal": "Annual International Conference of the I",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43231952/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43231361",
-        "title": "An Approach for Identifying IGH Variants from isoD7-Aβ-Specific B Cells in Elderly Donors Based on Sorting and Immunoglobulin Repertoire Analysis.",
-        "journal": "Doklady. Biochemistry and biophysics",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43231361/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43230932",
-        "title": "Interleukin-2 dosing frequency shapes plasma and cerebrospinal fluid proteomic responses in Alzheimer's disease.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43230932/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "dx": [
+      {
+        "pmid": "43241144",
+        "title": "Quantitative Susceptibility Mapping of Subcortical Nuclei in Early Alzheimer's Disease: Associations With Amyloid and Perivascular Imaging Markers.",
+        "journal": "Academic radiology",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43241144/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43238865",
         "title": "Precision Diagnostics in Alzheimer's Disease: Hierarchical Multimodal Architecture and Modality Saturation in the NACC Cohort.",
@@ -268,19 +278,29 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43231322/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43229324",
-        "title": "Reducing Alzheimer's diagnostic uncertainty with a sequential plasma p-tau217 workflow in real-world memory clinic practice.",
-        "journal": "Alzheimer's research &amp; therapy",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43229324/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "prev": [
+      {
+        "pmid": "43240652",
+        "title": "Progesterone and the Gut-Bone-Brain Axis in Female Reproductive Aging and Alzheimer's Disease: A Systems-Level Framework.",
+        "journal": "Ageing research reviews",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43240652/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43240268",
+        "title": "Association of physical activity with change in physical function in individuals with atrial fibrillation: The Atherosclerosis Risk in Communities (ARIC) study.",
+        "journal": "Archives of gerontology and geriatrics",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43240268/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43238626",
         "title": "Implementation Adaptations of a Fully Digital Dyadic Physical Activity Intervention for Older Adults with and Without Dementia: A Prospective Observational Study.",
@@ -338,26 +358,6 @@
         "year": "2026",
         "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43233022/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43232847",
-        "title": "Electrodermal-Centered Multimodal Prediction of Agitation in People Living with Dementia.",
-        "journal": "Annual International Conference of the I",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43232847/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43232691",
-        "title": "Sleep EEG Signal Criticality as a Non-Invasive Predictor of Cognitive Decline in Dementia.",
-        "journal": "Annual International Conference of the I",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43232691/",
         "zh": "",
         "evidence": "OTHER"
       }
