@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T04:31:28.546480Z",
+  "updated": "2026-12-26T17:17:42.470031Z",
   "feeds": [
     {
       "id": "drug",
@@ -200,6 +200,16 @@
     ],
     "dx": [
       {
+        "pmid": "43242115",
+        "title": "Accuracy of Odor Identification and Global Cognition for Identifying Lack of Cognitive Decline and Dementia.",
+        "journal": "International journal of geriatric psych",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43242115/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
         "pmid": "43241144",
         "title": "Quantitative Susceptibility Mapping of Subcortical Nuclei in Early Alzheimer's Disease: Associations With Amyloid and Perivascular Imaging Markers.",
         "journal": "Academic radiology",
@@ -268,19 +278,39 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43234798/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43231322",
-        "title": "Immuno-DNAzyme Cascade Nanopore Assay for Alzheimer's Disease Biomarker p-Tau217 in Human Serum.",
-        "journal": "Analytical chemistry",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43231322/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "prev": [
+      {
+        "pmid": "43242016",
+        "title": "Traumatic Brain Injury and Depression Symptoms in Aging: A Longitudinal Study of Five Population-based Cohorts.",
+        "journal": "The American journal of geriatric psychi",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43242016/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43241925",
+        "title": "Comparative health benefits of 'weekend warrior' and regularly active physical activity patterns: a systematic review and meta-analysis of 0.69 million participants from prospective cohort studies.",
+        "journal": "BMJ evidence-based medicine",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43241925/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43241832",
+        "title": "Cellular and molecular mechanisms underlying the potential use of vagus nerve stimulation in Parkinson's disease and Alzheimer's disease.",
+        "journal": "Brain research bulletin",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43241832/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43240652",
         "title": "Progesterone and the Gut-Bone-Brain Axis in Female Reproductive Aging and Alzheimer's Disease: A Systems-Level Framework.",
@@ -328,36 +358,6 @@
         "year": "2026",
         "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43234292/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43234114",
-        "title": "Population attributable fractions of major risk factors for Alzheimer's disease in U.S. older adults.",
-        "journal": "Experimental gerontology",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43234114/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43233947",
-        "title": "Multi-site MRI analysis of regional differences in brain morphometry associated with age, hearing loss, and tinnitus across the adult lifespan.",
-        "journal": "Neurobiology of aging",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43233947/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43233022",
-        "title": "An Attention-Based Framework for Alzheimer's Disease Classification Using Resting-State fMRI.",
-        "journal": "Annual International Conference of the I",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43233022/",
         "zh": "",
         "evidence": "OTHER"
       }
