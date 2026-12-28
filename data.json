@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T04:41:16.722487Z",
+  "updated": "2026-12-28T21:58:04.498903Z",
   "feeds": [
     {
       "id": "drug",
@@ -35,6 +35,16 @@
   ],
   "items": {
     "drug": [
+      {
+        "pmid": "43244369",
+        "title": "Mass Measurements Reveal Electrostatic Modulation of Client Recruitment by Microtubule-Associated Protein Tau.",
+        "journal": "Nano letters",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43244369/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43217443",
         "title": "A Review of Transferrin Receptor 1 Molecular Shuttles of Monoclonal Antibodies for the Treatment of Alzheimer's Disease.",
@@ -102,16 +112,6 @@
         "year": "2026",
         "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43194388/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43191671",
-        "title": "The m6A/IGF2BP2/HMGA1 Axis Promotes Proliferation and Metabolic Adaptation to Enhance Recombinant Protein Production in Chinese Hamster Ovary Cells.",
-        "journal": "FASEB journal : official publication of ",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43191671/",
         "zh": "",
         "evidence": "OTHER"
       }
