@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T05:51:54.168798Z",
+  "updated": "2026-12-29T19:36:33.175017Z",
   "feeds": [
     {
       "id": "drug",
@@ -118,6 +118,26 @@
     ],
     "mech": [
       {
+        "pmid": "43251556",
+        "title": "From detection to communication: an operational framework for deciding whether and how to share biologically defined Alzheimer's disease risk with cognitively unimpaired individuals.",
+        "journal": "Alzheimer's &amp; dementia : the journal",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43251556/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43251302",
+        "title": "Alzheimer's Disease as the Result of Aberrant Reactivation of Embryonic Brain Pathways Silenced Decades Earlier.",
+        "journal": "In vivo (Athens, Greece)",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43251302/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
         "pmid": "43246406",
         "title": "Choroid plexus and HSV-1 infection in Alzheimer's disease progression.",
         "journal": "Frontiers in cellular and infection micr",
@@ -176,29 +196,19 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43238145/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43238138",
-        "title": "Aging, Hyperexcitability, and Neuroinflammation as Drivers of Late-Onset Epilepsy.",
-        "journal": "Cells",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43238138/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43237410",
-        "title": "14-3-3ζ (YWHAZ) as a Molecular Hub and Candidate Biomarker Linking Amyloid-Tau Pathology and Clinical Progression in Alzheimer's Disease.",
-        "journal": "CNS neuroscience &amp; therapeutics",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43237410/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "dx": [
+      {
+        "pmid": "43250825",
+        "title": "Sleep health and neuroaxonal injury across adulthood: multi-cohort evidence linking sleep to circulating neurofilament light with proteomic effect modification.",
+        "journal": "Brain, behavior, and immunity",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43250825/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43249694",
         "title": "Parallel structural and amyloid pathways linking depressive symptoms to memory decline in non-demented older adults.",
@@ -268,19 +278,39 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43238865/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43238257",
-        "title": "The Neuroradiologist in the Era of Anti-Amyloid Therapies: A Perspective on MRI Protocols, ARIA Surveillance, and Clinical Realities.",
-        "journal": "Clinics and practice",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43238257/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "prev": [
+      {
+        "pmid": "43252521",
+        "title": "Increasing resting cardiac output in older adults produces sustained cognitive improvement.",
+        "journal": "Journal of Alzheimer's disease : JAD",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43252521/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43251146",
+        "title": "Safety and efficacy of neuroimaging and exercise effect-informed target selection for repetitive transcranial magnetic stimulation for chronic knee pain with comorbid mild cognitive impairment: study protocol of a single-blind, sham-controlled, 2×2 factorial randomised trial.",
+        "journal": "BMJ open",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43251146/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43250585",
+        "title": "Cognitive and motor reserve as dimensions of clinical resilience in neurodegenerative disorders: A scoping review.",
+        "journal": "Neuroscience and biobehavioral reviews",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43250585/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43248763",
         "title": "Potential Retinal Biomarkers in Early Alzheimer's Disease: A 4-Year Follow-Up.",
@@ -328,36 +358,6 @@
         "year": "2026",
         "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43246766/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43246725",
-        "title": "Mediterranean, DASH, and MIND dietary patterns and cognitive outcomes in adults: a systematic review of prospective cohort studies and randomized trials.",
-        "journal": "Frontiers in nutrition",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43246725/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43246465",
-        "title": "Machine learning prediction of postoperative delirium in gastric cancer patients.",
-        "journal": "Frontiers in oncology",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43246465/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43245441",
-        "title": "Brain-body multi-omics across depression and cognitive ageing spectrum.",
-        "journal": "iMetaOmics",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43245441/",
         "zh": "",
         "evidence": "OTHER"
       }
