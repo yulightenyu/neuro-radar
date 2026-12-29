@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T21:58:04.498903Z",
+  "updated": "2026-12-29T05:51:54.168798Z",
   "feeds": [
     {
       "id": "drug",
@@ -118,6 +118,36 @@
     ],
     "mech": [
       {
+        "pmid": "43246406",
+        "title": "Choroid plexus and HSV-1 infection in Alzheimer's disease progression.",
+        "journal": "Frontiers in cellular and infection micr",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43246406/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43246336",
+        "title": "Integrating amyloid PET and white matter hyperintensity burden for biomarker-based stratification of amyloid and vascular pathology across the dementia spectrum.",
+        "journal": "Frontiers in neurology",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43246336/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43245635",
+        "title": "A brain-wide map of microvascular rarefaction in an Alzheimer's disease mouse model reveals selective vulnerability of capillary networks.",
+        "journal": "Imaging neuroscience (Cambridge, Mass.)",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43245635/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
         "pmid": "43239668",
         "title": "Rapamycin enhances synaptic and cognitive function via brain-derived neurotrophic factor-tropomyosin receptor kinase B signaling in an experimental Alzheimer's disease model.",
         "journal": "Behavioural pharmacology",
@@ -166,39 +196,49 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43237410/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43235058",
-        "title": "Gut microbiota as a participant: oral melatonin links to ferroptosis to rescue Alzheimer's disease brain and colon in iron overload.",
-        "journal": "Molecular medicine (Cambridge, Mass.)",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43235058/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43234798",
-        "title": "In Vivo Assessment of Cell Type-Specific Microstructural Remodeling in Alzheimer's Disease Using Time-Dependent Diffusion-Weighted MR Spectroscopy.",
-        "journal": "NMR in biomedicine",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43234798/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43232144",
-        "title": "Prediction of Multiple Distinct Post Mortem Neuropathology Using in Vivo Brain MRI and Automated Machine Learning.",
-        "journal": "Annual International Conference of the I",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43232144/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "dx": [
+      {
+        "pmid": "43249694",
+        "title": "Parallel structural and amyloid pathways linking depressive symptoms to memory decline in non-demented older adults.",
+        "journal": "Frontiers in aging neuroscience",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43249694/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43247084",
+        "title": "Research on the correlation between inositol polyphosphate-5-phosphatase D (INPP5D) and Alzheimer's disease.",
+        "journal": "Frontiers in aging neuroscience",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43247084/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43246336",
+        "title": "Integrating amyloid PET and white matter hyperintensity burden for biomarker-based stratification of amyloid and vascular pathology across the dementia spectrum.",
+        "journal": "Frontiers in neurology",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43246336/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43245225",
+        "title": "Clinical Validation of a Novel Blood Test to Detect Brain Amyloid Pathology.",
+        "journal": "JAMA neurology",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43245225/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43242115",
         "title": "Accuracy of Odor Identification and Global Cognition for Identifying Lack of Cognitive Decline and Dementia.",
@@ -238,126 +278,86 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43238257/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43237923",
-        "title": "A Self-Propelled Microfluidic Chip: Magnetic Nanoprobes for Electrochemical p-Tau217 Protein Detection.",
-        "journal": "Biosensors",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43237923/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43237913",
-        "title": "Multiplexed Surface Plasmon Resonance Imaging for Simultaneous Detection of Six Alzheimer's Disease-Associated Plasma Biomarkers, Analytical Characterization and an Exploratory Case-Control Study.",
-        "journal": "Biosensors",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43237913/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43236750",
-        "title": "Plasma Phosphorylated Tau 217 and Microtubule-Binding Region Phosphorylated Tau 243 Reflect Cognitive Impairment in Patients Following Acute Myocardial Infarction.",
-        "journal": "Clinical interventions in aging",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43236750/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43234798",
-        "title": "In Vivo Assessment of Cell Type-Specific Microstructural Remodeling in Alzheimer's Disease Using Time-Dependent Diffusion-Weighted MR Spectroscopy.",
-        "journal": "NMR in biomedicine",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43234798/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "prev": [
       {
-        "pmid": "43242016",
-        "title": "Traumatic Brain Injury and Depression Symptoms in Aging: A Longitudinal Study of Five Population-based Cohorts.",
-        "journal": "The American journal of geriatric psychi",
+        "pmid": "43248763",
+        "title": "Potential Retinal Biomarkers in Early Alzheimer's Disease: A 4-Year Follow-Up.",
+        "journal": "Eye and brain",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43242016/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43248763/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43241925",
-        "title": "Comparative health benefits of 'weekend warrior' and regularly active physical activity patterns: a systematic review and meta-analysis of 0.69 million participants from prospective cohort studies.",
-        "journal": "BMJ evidence-based medicine",
+        "pmid": "43248541",
+        "title": "Socioeconomic Gradient in Mortality and Temporal Variation in Health Behaviours Measured Over 28 Years: A Longitudinal Analysis of the Whitehall II Study.",
+        "journal": "Cureus",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43241925/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43248541/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43241832",
-        "title": "Cellular and molecular mechanisms underlying the potential use of vagus nerve stimulation in Parkinson's disease and Alzheimer's disease.",
-        "journal": "Brain research bulletin",
+        "pmid": "43247939",
+        "title": "Relationship between ANU-ADRI, flourishing, and subjective cognitive complaints in community residents: a correlational study.",
+        "journal": "Frontiers in psychology",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43241832/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43247939/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43240652",
-        "title": "Progesterone and the Gut-Bone-Brain Axis in Female Reproductive Aging and Alzheimer's Disease: A Systems-Level Framework.",
-        "journal": "Ageing research reviews",
+        "pmid": "43247612",
+        "title": "Multiscale excitation/inhibition dynamics: a dynamical-systems framework for development, aging, and psychiatric transitions across the lifespan.",
+        "journal": "Frontiers in computational neuroscience",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43240652/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43247612/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43240268",
-        "title": "Association of physical activity with change in physical function in individuals with atrial fibrillation: The Atherosclerosis Risk in Communities (ARIC) study.",
-        "journal": "Archives of gerontology and geriatrics",
+        "pmid": "43246766",
+        "title": "Dance movement therapy and dance-based interventions in depression and neurodegenerative disorders: clinical outcomes and hypothesis-generating links with stress physiology, neuroplasticity, and immune signaling.",
+        "journal": "Frontiers in immunology",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43240268/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43246766/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43238626",
-        "title": "Implementation Adaptations of a Fully Digital Dyadic Physical Activity Intervention for Older Adults with and Without Dementia: A Prospective Observational Study.",
-        "journal": "Geriatrics (Basel, Switzerland)",
+        "pmid": "43246725",
+        "title": "Mediterranean, DASH, and MIND dietary patterns and cognitive outcomes in adults: a systematic review of prospective cohort studies and randomized trials.",
+        "journal": "Frontiers in nutrition",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43238626/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43246725/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43235662",
-        "title": "[Related factors of motoric cognitive risk syndrome among middle-aged and elderly adults in island of Zhejiang Province].",
-        "journal": "Zhonghua liu xing bing xue za zhi = Zhon",
+        "pmid": "43246465",
+        "title": "Machine learning prediction of postoperative delirium in gastric cancer patients.",
+        "journal": "Frontiers in oncology",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43235662/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43246465/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43234292",
-        "title": "Examining the longitudinal associations between blood-based biomarkers of brain amyloid, neurodegeneration, and neuroinflammation with depressive symptoms.",
-        "journal": "Biological psychiatry",
+        "pmid": "43245441",
+        "title": "Brain-body multi-omics across depression and cognitive ageing spectrum.",
+        "journal": "iMetaOmics",
         "year": "2026",
         "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43234292/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43245441/",
         "zh": "",
         "evidence": "OTHER"
       }
