@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T04:52:18.928951Z",
+  "updated": "2026-12-30T19:00:53.139809Z",
   "feeds": [
     {
       "id": "drug",
@@ -35,6 +35,16 @@
   ],
   "items": {
     "drug": [
+      {
+        "pmid": "43255407",
+        "title": "[125I]Donanemab, [125I]Lecanemab, and [125I]Aducanumab competitive binding studies in postmortem human Alzheimer's disease frontal cortex and brain meninges with preliminary evaluation of [125I]Trontinemab.",
+        "journal": "Research square",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43255407/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43244369",
         "title": "Mass Measurements Reveal Electrostatic Modulation of Client Recruitment by Microtubule-Associated Protein Tau.",
@@ -104,19 +114,49 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43195436/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43194388",
-        "title": "Sex differences in the clinical efficacy of anti-amyloid monoclonal antibodies: A meta-analysis of phase III trials in Alzheimer's disease.",
-        "journal": "Journal of Alzheimer's disease : JAD",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43194388/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "mech": [
+      {
+        "pmid": "43257335",
+        "title": "Haichang Bushen Huazhuo Yinao Formula Ameliorates Alzheimer's Disease in an AlCl3/D-Galactose-Induced Mouse Model by Modulating Autophagic Dysfunction.",
+        "journal": "Journal of visualized experiments : JoVE",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43257335/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43257307",
+        "title": "Elucidating the Association Between Serum Fatty Acid-Binding Proteins and Alzheimer's Disease: A Two-Sample Mendelian Randomization Study.",
+        "journal": "Journal of visualized experiments : JoVE",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43257307/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43255294",
+        "title": "Distinctive features of the fatty acid profile in patients with neurodegenerative diseases and post-covid syndrome.",
+        "journal": "Biomeditsinskaia khimiia",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43255294/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43254753",
+        "title": "Age-Dependent NMDA Subunit Expression Tracks Regional Vulnerability in a Knock-In APP Mouse Model of Alzheimer's Disease.",
+        "journal": "CNS neuroscience &amp; therapeutics",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43254753/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43253168",
         "title": "Age at Menopause and Apolipoprotein E ε4 in Alzheimer Disease.",
@@ -154,46 +194,6 @@
         "year": "2026",
         "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43246406/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43246336",
-        "title": "Integrating amyloid PET and white matter hyperintensity burden for biomarker-based stratification of amyloid and vascular pathology across the dementia spectrum.",
-        "journal": "Frontiers in neurology",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43246336/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43245635",
-        "title": "A brain-wide map of microvascular rarefaction in an Alzheimer's disease mouse model reveals selective vulnerability of capillary networks.",
-        "journal": "Imaging neuroscience (Cambridge, Mass.)",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43245635/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43239668",
-        "title": "Rapamycin enhances synaptic and cognitive function via brain-derived neurotrophic factor-tropomyosin receptor kinase B signaling in an experimental Alzheimer's disease model.",
-        "journal": "Behavioural pharmacology",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43239668/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43238205",
-        "title": "Lysosomal Failure as an Early Driver and Therapeutic Target in Alzheimer's Disease.",
-        "journal": "Cells",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43238205/",
         "zh": "",
         "evidence": "OTHER"
       }
@@ -282,6 +282,36 @@
     ],
     "prev": [
       {
+        "pmid": "43255737",
+        "title": "Sham PET for the Dominantly Inherited Alzheimer Network Trials Unit: a framework for clinical trials utilizing PET imaging.",
+        "journal": "Frontiers in medicine",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43255737/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43255642",
+        "title": "Chengdu early Alzheimer's support effort (CEASE): protocol and baseline findings from a prospective cohort across the Alzheimer's disease clinical continuum in Southwest China.",
+        "journal": "Frontiers in aging neuroscience",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43255642/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43255632",
+        "title": "Summary of best evidence for dementia prevention in older adults with mild cognitive impairment.",
+        "journal": "Frontiers in public health",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43255632/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
         "pmid": "43254237",
         "title": "Polycystic Ovary Syndrome and Alzheimer's Disease: Could Early-Life Gut Dysbiosis Be the Missing Causal Link?",
         "journal": "Ageing research reviews",
@@ -328,36 +358,6 @@
         "year": "2026",
         "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43250585/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43248763",
-        "title": "Potential Retinal Biomarkers in Early Alzheimer's Disease: A 4-Year Follow-Up.",
-        "journal": "Eye and brain",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43248763/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43248541",
-        "title": "Socioeconomic Gradient in Mortality and Temporal Variation in Health Behaviours Measured Over 28 Years: A Longitudinal Analysis of the Whitehall II Study.",
-        "journal": "Cureus",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43248541/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43247939",
-        "title": "Relationship between ANU-ADRI, flourishing, and subjective cognitive complaints in community residents: a correlational study.",
-        "journal": "Frontiers in psychology",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43247939/",
         "zh": "",
         "evidence": "OTHER"
       }
