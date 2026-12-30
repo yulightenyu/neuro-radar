@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T19:36:33.175017Z",
+  "updated": "2026-12-30T04:52:18.928951Z",
   "feeds": [
     {
       "id": "drug",
@@ -118,6 +118,16 @@
     ],
     "mech": [
       {
+        "pmid": "43253168",
+        "title": "Age at Menopause and Apolipoprotein E ε4 in Alzheimer Disease.",
+        "journal": "JAMA network open",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43253168/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
         "pmid": "43251556",
         "title": "From detection to communication: an operational framework for deciding whether and how to share biologically defined Alzheimer's disease risk with cognitively unimpaired individuals.",
         "journal": "Alzheimer's &amp; dementia : the journal",
@@ -186,19 +196,29 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43238205/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43238145",
-        "title": "The Glycogen Paradox in Alzheimer's Disease: Divergent Neuronal and Microglial Roles in Tau Toxicity, Autophagy, and Amyloid-β Clearance.",
-        "journal": "Cells",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43238145/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "dx": [
+      {
+        "pmid": "43254274",
+        "title": "Plasminogen activator inhibitor-1 links atherosclerosis to Alzheimer's disease pathology through impaired fibrinolysis.",
+        "journal": "The Journal of biological chemistry",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43254274/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43253168",
+        "title": "Age at Menopause and Apolipoprotein E ε4 in Alzheimer Disease.",
+        "journal": "JAMA network open",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43253168/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43250825",
         "title": "Sleep health and neuroaxonal injury across adulthood: multi-cohort evidence linking sleep to circulating neurofilament light with proteomic effect modification.",
@@ -258,29 +278,29 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43242115/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43241144",
-        "title": "Quantitative Susceptibility Mapping of Subcortical Nuclei in Early Alzheimer's Disease: Associations With Amyloid and Perivascular Imaging Markers.",
-        "journal": "Academic radiology",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43241144/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43238865",
-        "title": "Precision Diagnostics in Alzheimer's Disease: Hierarchical Multimodal Architecture and Modality Saturation in the NACC Cohort.",
-        "journal": "Journal of personalized medicine",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43238865/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "prev": [
+      {
+        "pmid": "43254237",
+        "title": "Polycystic Ovary Syndrome and Alzheimer's Disease: Could Early-Life Gut Dysbiosis Be the Missing Causal Link?",
+        "journal": "Ageing research reviews",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43254237/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43253168",
+        "title": "Age at Menopause and Apolipoprotein E ε4 in Alzheimer Disease.",
+        "journal": "JAMA network open",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43253168/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43252521",
         "title": "Increasing resting cardiac output in older adults produces sustained cognitive improvement.",
@@ -338,26 +358,6 @@
         "year": "2026",
         "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43247939/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43247612",
-        "title": "Multiscale excitation/inhibition dynamics: a dynamical-systems framework for development, aging, and psychiatric transitions across the lifespan.",
-        "journal": "Frontiers in computational neuroscience",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43247612/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43246766",
-        "title": "Dance movement therapy and dance-based interventions in depression and neurodegenerative disorders: clinical outcomes and hypothesis-generating links with stress physiology, neuroplasticity, and immune signaling.",
-        "journal": "Frontiers in immunology",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43246766/",
         "zh": "",
         "evidence": "OTHER"
       }
