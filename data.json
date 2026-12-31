@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T19:00:53.139809Z",
+  "updated": "2026-12-31T04:56:29.087073Z",
   "feeds": [
     {
       "id": "drug",
@@ -118,6 +118,16 @@
     ],
     "mech": [
       {
+        "pmid": "43258003",
+        "title": "S100A8 inhibits Aβ42 secondary nucleation by targeting fibril surfaces altered by familial Alzheimer's disease mutations.",
+        "journal": "Proceedings of the National Academy of S",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43258003/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
         "pmid": "43257335",
         "title": "Haichang Bushen Huazhuo Yinao Formula Ameliorates Alzheimer's Disease in an AlCl3/D-Galactose-Induced Mouse Model by Modulating Autophagic Dysfunction.",
         "journal": "Journal of visualized experiments : JoVE",
@@ -184,16 +194,6 @@
         "year": "2026",
         "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43251302/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43246406",
-        "title": "Choroid plexus and HSV-1 infection in Alzheimer's disease progression.",
-        "journal": "Frontiers in cellular and infection micr",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43246406/",
         "zh": "",
         "evidence": "OTHER"
       }
@@ -282,6 +282,26 @@
     ],
     "prev": [
       {
+        "pmid": "43258986",
+        "title": "One workout transiently modulates entorhinal coding in adults at genetic risk for Alzheimer's disease.",
+        "journal": "The Journal of neuroscience : the offici",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43258986/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43258218",
+        "title": "Lower risk of Parkinson's disease and dementia in patients with atrial fibrillation receiving direct oral anticoagulants: A nationwide cohort study.",
+        "journal": "Parkinsonism &amp; related disorders",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43258218/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
         "pmid": "43255737",
         "title": "Sham PET for the Dominantly Inherited Alzheimer Network Trials Unit: a framework for clinical trials utilizing PET imaging.",
         "journal": "Frontiers in medicine",
@@ -338,26 +358,6 @@
         "year": "2026",
         "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43252521/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43251146",
-        "title": "Safety and efficacy of neuroimaging and exercise effect-informed target selection for repetitive transcranial magnetic stimulation for chronic knee pain with comorbid mild cognitive impairment: study protocol of a single-blind, sham-controlled, 2×2 factorial randomised trial.",
-        "journal": "BMJ open",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43251146/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43250585",
-        "title": "Cognitive and motor reserve as dimensions of clinical resilience in neurodegenerative disorders: A scoping review.",
-        "journal": "Neuroscience and biobehavioral reviews",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43250585/",
         "zh": "",
         "evidence": "OTHER"
       }
