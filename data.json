@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T04:56:29.087073Z",
+  "updated": "2026-12-31T19:29:51.862937Z",
   "feeds": [
     {
       "id": "drug",
@@ -200,6 +200,46 @@
     ],
     "dx": [
       {
+        "pmid": "43261718",
+        "title": "The role of neuropsychology in the biomarker era: Challenges, opportunities, and future directions.",
+        "journal": "The Clinical neuropsychologist",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43261718/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43260951",
+        "title": "The clinical application of plasma biomarkers for Alzheimer's disease in a Hong Kong cohort with cognitive impairment.",
+        "journal": "Alzheimer's &amp; dementia (Amsterdam, N",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43260951/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43260938",
+        "title": "MRI-augmented p-tau217 estimation of tau burden in cognitively unimpaired adults.",
+        "journal": "Alzheimer's &amp; dementia (Amsterdam, N",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43260938/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43259721",
+        "title": "Amyloid PET Status Defined by Clinical Read versus Centiloid Quantitation: Discordance as an Indicator of Emergent Pathology.",
+        "journal": "medRxiv : the preprint server for health",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43259721/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
         "pmid": "43254274",
         "title": "Plasminogen activator inhibitor-1 links atherosclerosis to Alzheimer's disease pathology through impaired fibrinolysis.",
         "journal": "The Journal of biological chemistry",
@@ -238,49 +278,69 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43249694/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43247084",
-        "title": "Research on the correlation between inositol polyphosphate-5-phosphatase D (INPP5D) and Alzheimer's disease.",
-        "journal": "Frontiers in aging neuroscience",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43247084/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43246336",
-        "title": "Integrating amyloid PET and white matter hyperintensity burden for biomarker-based stratification of amyloid and vascular pathology across the dementia spectrum.",
-        "journal": "Frontiers in neurology",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43246336/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43245225",
-        "title": "Clinical Validation of a Novel Blood Test to Detect Brain Amyloid Pathology.",
-        "journal": "JAMA neurology",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43245225/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43242115",
-        "title": "Accuracy of Odor Identification and Global Cognition for Identifying Lack of Cognitive Decline and Dementia.",
-        "journal": "International journal of geriatric psych",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43242115/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "prev": [
+      {
+        "pmid": "43261738",
+        "title": "Exploration of Candidate Biomarkers for Alzheimer's Disease-Related Brain Networks: A Narrative Review of Functional Near-Infrared Spectroscopy Technological Innovation and Clinical Practice.",
+        "journal": "Current Alzheimer research",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43261738/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43260938",
+        "title": "MRI-augmented p-tau217 estimation of tau burden in cognitively unimpaired adults.",
+        "journal": "Alzheimer's &amp; dementia (Amsterdam, N",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43260938/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43260209",
+        "title": "Carrier protein supplementation preserves cerebrospinal fluid GFAP and Alzheimer's disease-associated group differences across freeze-thaw cycles.",
+        "journal": "Frontiers in aging neuroscience",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43260209/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43259696",
+        "title": "Midlife Insomnia, Suvorexant Treatment, Risk of Dementia and Mild Cognitive Impairment: Sex-Specific Associations with Time to ADRD Diagnosis.",
+        "journal": "medRxiv : the preprint server for health",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43259696/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43259691",
+        "title": "Multifaceted Daily-Living Gait Reveals Age-Related Differences during Midlife and Predicts Adverse Health Outcomes.",
+        "journal": "medRxiv : the preprint server for health",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43259691/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43259669",
+        "title": "Associations between 20-year sleep duration trajectories from middle to early old age and risk of incident frailty.",
+        "journal": "medRxiv : the preprint server for health",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43259669/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43258986",
         "title": "One workout transiently modulates entorhinal coding in adults at genetic risk for Alzheimer's disease.",
@@ -298,66 +358,6 @@
         "year": "2026",
         "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43258218/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43255737",
-        "title": "Sham PET for the Dominantly Inherited Alzheimer Network Trials Unit: a framework for clinical trials utilizing PET imaging.",
-        "journal": "Frontiers in medicine",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43255737/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43255642",
-        "title": "Chengdu early Alzheimer's support effort (CEASE): protocol and baseline findings from a prospective cohort across the Alzheimer's disease clinical continuum in Southwest China.",
-        "journal": "Frontiers in aging neuroscience",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43255642/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43255632",
-        "title": "Summary of best evidence for dementia prevention in older adults with mild cognitive impairment.",
-        "journal": "Frontiers in public health",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43255632/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43254237",
-        "title": "Polycystic Ovary Syndrome and Alzheimer's Disease: Could Early-Life Gut Dysbiosis Be the Missing Causal Link?",
-        "journal": "Ageing research reviews",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43254237/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43253168",
-        "title": "Age at Menopause and Apolipoprotein E ε4 in Alzheimer Disease.",
-        "journal": "JAMA network open",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43253168/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43252521",
-        "title": "Increasing resting cardiac output in older adults produces sustained cognitive improvement.",
-        "journal": "Journal of Alzheimer's disease : JAD",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43252521/",
         "zh": "",
         "evidence": "OTHER"
       }
