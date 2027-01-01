@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T05:17:17.068849Z",
+  "updated": "2027-01-01T19:26:13.283131Z",
   "feeds": [
     {
       "id": "drug",
@@ -35,6 +35,26 @@
   ],
   "items": {
     "drug": [
+      {
+        "pmid": "43265186",
+        "title": "Anti-amyloid activity of carrageenan-loaded liposomal nanocarriers against subcutaneous insulin-induced amyloid masses in rats.",
+        "journal": "ADMET &amp; DMPK",
+        "year": "2027",
+        "month": "01",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43265186/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43263129",
+        "title": "Risk of ARIA-E and ARIA-H in randomized trials of gantenerumab and donanemab: a systematic review and meta-analysis.",
+        "journal": "Arquivos de neuro-psiquiatria",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43263129/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43255407",
         "title": "[125I]Donanemab, [125I]Lecanemab, and [125I]Aducanumab competitive binding studies in postmortem human Alzheimer's disease frontal cortex and brain meninges with preliminary evaluation of [125I]Trontinemab.",
@@ -94,29 +114,19 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43201893/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43196258",
-        "title": "Sex, race, and ethnicity differences in the results and safety of FDA-approved anti-amyloid beta immunotherapies for Alzheimer's disease: A systematic review.",
-        "journal": "Journal of Alzheimer's disease : JAD",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43196258/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43195436",
-        "title": "Donanemab and tau burden in early Alzheimer's disease: clinical evidence and prospects for combination immunotherapy.",
-        "journal": "Frontiers in aging neuroscience",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43195436/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "mech": [
+      {
+        "pmid": "43263129",
+        "title": "Risk of ARIA-E and ARIA-H in randomized trials of gantenerumab and donanemab: a systematic review and meta-analysis.",
+        "journal": "Arquivos de neuro-psiquiatria",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43263129/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43258003",
         "title": "S100A8 inhibits Aβ42 secondary nucleation by targeting fibril surfaces altered by familial Alzheimer's disease mutations.",
@@ -184,16 +194,6 @@
         "year": "2026",
         "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43251556/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43251302",
-        "title": "Alzheimer's Disease as the Result of Aberrant Reactivation of Embryonic Brain Pathways Silenced Decades Earlier.",
-        "journal": "In vivo (Athens, Greece)",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43251302/",
         "zh": "",
         "evidence": "OTHER"
       }
@@ -282,6 +282,16 @@
     ],
     "prev": [
       {
+        "pmid": "43263769",
+        "title": "Expressed Emotion in Dementia Caregiving: Pathway From Behavioural Symptoms and Maladaptive Attribution to Health Outcomes.",
+        "journal": "Journal of advanced nursing",
+        "year": "2026",
+        "month": "12",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43263769/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
         "pmid": "43261738",
         "title": "Exploration of Candidate Biomarkers for Alzheimer's Disease-Related Brain Networks: A Narrative Review of Functional Near-Infrared Spectroscopy Technological Innovation and Clinical Practice.",
         "journal": "Current Alzheimer research",
@@ -335,8 +345,8 @@
         "pmid": "43259669",
         "title": "Associations between 20-year sleep duration trajectories from middle to early old age and risk of incident frailty.",
         "journal": "medRxiv : the preprint server for health",
-        "year": "2026",
-        "month": "12",
+        "year": "2027",
+        "month": "01",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43259669/",
         "zh": "",
         "evidence": "OTHER"
@@ -348,16 +358,6 @@
         "year": "2026",
         "month": "12",
         "link": "https://pubmed.ncbi.nlm.nih.gov/43258986/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43258218",
-        "title": "Lower risk of Parkinson's disease and dementia in patients with atrial fibrillation receiving direct oral anticoagulants: A nationwide cohort study.",
-        "journal": "Parkinsonism &amp; related disorders",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43258218/",
         "zh": "",
         "evidence": "OTHER"
       }
