@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T19:26:13.283131Z",
+  "updated": "2027-01-02T04:47:11.956924Z",
   "feeds": [
     {
       "id": "drug",
@@ -35,6 +35,16 @@
   ],
   "items": {
     "drug": [
+      {
+        "pmid": "43265554",
+        "title": "Editorial on: Subcutaneous lecanemab for early Alzheimer's disease: human factors validation study evaluating safe and effective use of an autoinjector.",
+        "journal": "The journal of prevention of Alzheimer's",
+        "year": "2027",
+        "month": "01",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43265554/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43265186",
         "title": "Anti-amyloid activity of carrageenan-loaded liposomal nanocarriers against subcutaneous insulin-induced amyloid masses in rats.",
@@ -104,19 +114,19 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43207139/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43201893",
-        "title": "Evidence-Based Therapeutic Strategies for Degenerative Neurocognitive Decline in Early Alzheimer's Disease: A Systematic Review of Randomized Controlled Trials.",
-        "journal": "Cureus",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43201893/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "mech": [
+      {
+        "pmid": "43265470",
+        "title": "Individual-level variable selection with false discovery rate control for genetic studies under continuous heterogeneity.",
+        "journal": "Science advances",
+        "year": "2027",
+        "month": "01",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43265470/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43263129",
         "title": "Risk of ARIA-E and ARIA-H in randomized trials of gantenerumab and donanemab: a systematic review and meta-analysis.",
@@ -186,19 +196,29 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43253168/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43251556",
-        "title": "From detection to communication: an operational framework for deciding whether and how to share biologically defined Alzheimer's disease risk with cognitively unimpaired individuals.",
-        "journal": "Alzheimer's &amp; dementia : the journal",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43251556/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "dx": [
+      {
+        "pmid": "43265581",
+        "title": "Atypical post-lecanemab deterioration without MRI-defined ARIA: Multimodal PET findings in Alzheimer's disease.",
+        "journal": "The journal of prevention of Alzheimer's",
+        "year": "2027",
+        "month": "01",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43265581/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43265579",
+        "title": "Excess mortality in early-onset Alzheimer's disease and its association with imaging biomarkers.",
+        "journal": "The journal of prevention of Alzheimer's",
+        "year": "2027",
+        "month": "01",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43265579/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
       {
         "pmid": "43261718",
         "title": "The role of neuropsychology in the biomarker era: Challenges, opportunities, and future directions.",
@@ -258,106 +278,86 @@
         "link": "https://pubmed.ncbi.nlm.nih.gov/43253168/",
         "zh": "",
         "evidence": "OTHER"
-      },
-      {
-        "pmid": "43250825",
-        "title": "Sleep health and neuroaxonal injury across adulthood: multi-cohort evidence linking sleep to circulating neurofilament light with proteomic effect modification.",
-        "journal": "Brain, behavior, and immunity",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43250825/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43249694",
-        "title": "Parallel structural and amyloid pathways linking depressive symptoms to memory decline in non-demented older adults.",
-        "journal": "Frontiers in aging neuroscience",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43249694/",
-        "zh": "",
-        "evidence": "OTHER"
       }
     ],
     "prev": [
       {
-        "pmid": "43263769",
-        "title": "Expressed Emotion in Dementia Caregiving: Pathway From Behavioural Symptoms and Maladaptive Attribution to Health Outcomes.",
-        "journal": "Journal of advanced nursing",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43263769/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43261738",
-        "title": "Exploration of Candidate Biomarkers for Alzheimer's Disease-Related Brain Networks: A Narrative Review of Functional Near-Infrared Spectroscopy Technological Innovation and Clinical Practice.",
-        "journal": "Current Alzheimer research",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43261738/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43260938",
-        "title": "MRI-augmented p-tau217 estimation of tau burden in cognitively unimpaired adults.",
-        "journal": "Alzheimer's &amp; dementia (Amsterdam, N",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43260938/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43260209",
-        "title": "Carrier protein supplementation preserves cerebrospinal fluid GFAP and Alzheimer's disease-associated group differences across freeze-thaw cycles.",
-        "journal": "Frontiers in aging neuroscience",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43260209/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43259696",
-        "title": "Midlife Insomnia, Suvorexant Treatment, Risk of Dementia and Mild Cognitive Impairment: Sex-Specific Associations with Time to ADRD Diagnosis.",
-        "journal": "medRxiv : the preprint server for health",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43259696/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43259691",
-        "title": "Multifaceted Daily-Living Gait Reveals Age-Related Differences during Midlife and Predicts Adverse Health Outcomes.",
-        "journal": "medRxiv : the preprint server for health",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43259691/",
-        "zh": "",
-        "evidence": "OTHER"
-      },
-      {
-        "pmid": "43259669",
-        "title": "Associations between 20-year sleep duration trajectories from middle to early old age and risk of incident frailty.",
-        "journal": "medRxiv : the preprint server for health",
+        "pmid": "43265583",
+        "title": "The association of social network quality and size with cognitive outcomes in very old women.",
+        "journal": "The journal of prevention of Alzheimer's",
         "year": "2027",
         "month": "01",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43259669/",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43265583/",
         "zh": "",
         "evidence": "OTHER"
       },
       {
-        "pmid": "43258986",
-        "title": "One workout transiently modulates entorhinal coding in adults at genetic risk for Alzheimer's disease.",
-        "journal": "The Journal of neuroscience : the offici",
-        "year": "2026",
-        "month": "12",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43258986/",
+        "pmid": "43265582",
+        "title": "Threshold-dependent effects of cognitive reserve on tau-related cognitive decline: A longitudinal tau-PET study.",
+        "journal": "The journal of prevention of Alzheimer's",
+        "year": "2027",
+        "month": "01",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43265582/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43265574",
+        "title": "The LIBRA2 index and executive functioning at 10-year follow-up: Limited explanatory value and sex differences in individual risk factors.",
+        "journal": "The journal of prevention of Alzheimer's",
+        "year": "2027",
+        "month": "01",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43265574/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43265546",
+        "title": "Feasibility and acceptability of a multiday digital cognitive assessment in a diverse registry-based cohort: Boston Remote Assessment for Neurocognitive Health (BRANCH).",
+        "journal": "The journal of prevention of Alzheimer's",
+        "year": "2027",
+        "month": "01",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43265546/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43265545",
+        "title": "Stage-dependent neural associations with cognitive reserve: From efficiency to selective preservation.",
+        "journal": "The journal of prevention of Alzheimer's",
+        "year": "2027",
+        "month": "01",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43265545/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43265543",
+        "title": "Radiomic texture and macroscopic neurodegeneration as complementary imaging correlates of cognitive performance and cognitive reserve.",
+        "journal": "The journal of prevention of Alzheimer's",
+        "year": "2027",
+        "month": "01",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43265543/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43265542",
+        "title": "Associations between midlife diet and late-life risk of Alzheimer's Disease in a prospective cohort of women.",
+        "journal": "The journal of prevention of Alzheimer's",
+        "year": "2027",
+        "month": "01",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43265542/",
+        "zh": "",
+        "evidence": "OTHER"
+      },
+      {
+        "pmid": "43265535",
+        "title": "Cancer diagnosis, cognitive trajectories, and risks of dementia and mortality: a longitudinal study of the health and retirement study.",
+        "journal": "The journal of prevention of Alzheimer's",
+        "year": "2027",
+        "month": "01",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43265535/",
         "zh": "",
         "evidence": "OTHER"
       }
